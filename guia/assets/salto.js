@@ -86,7 +86,7 @@ loc: 'en-US', contaNossa: '* our estimate, based on 432% growth', u375: '375,000
       alt_preco: 'Three columns: starting price of 1,000 reais, 25 reais 1 year later, and 63 centavos 2 years later',
       alt_jovens: '100 squares represent jobs for young workers if they followed the trend in less exposed occupations. 15 fade out in July 2025 and 19 in June 2026',
       alt_humanoides: 'Three columns with half-year figures: 4,700 humanoid robots in the first half of 2025 by our estimate, 25,000 in the first half of 2026, and a projected average of 375,000 per half in 2030',
-      r_curso: 'Your course: {anos} and {custo}.', r_curso0: 'Your program: {anos}.', umAno: '1 year', nAnos: '{n} years',
+      r_curso: 'Your program: {anos} and {custo}.', r_curso0: 'Your program: {anos}.', umAno: '1 year', nAnos: '{n} years',
       r_frase: 'By the time you graduate, the size of the software task AI completes half the time doubles {f} if progress slows, {m} at the average pace since 2019, and {a} at the pace of the 2026 test.',
       vezes: 'times', vez: 'time', erro: 'Enter a duration from half a year to 8 years and a monthly tuition of zero or more.'
   };
@@ -104,7 +104,7 @@ loc: 'es-AR', contaNossa: '* cálculo propio, con un alza del 432%', u375: '375.
       alt_preco: 'Tres columnas: precio inicial de 1.000 reales, 25 reales 1 año después y 63 centavos 2 años después',
       alt_jovens: 'Cien cuadrados representan los empleos de jóvenes si siguieran el ritmo de las profesiones menos expuestas. Se apagan 15 en julio de 2025 y 19 en junio de 2026',
       alt_humanoides: 'Tres columnas por semestre: 4.700 humanoides en el primero de 2025, según nuestro cálculo, 25.000 en el primero de 2026 y una proyección promedio de 375.000 en 2030',
-      r_curso: 'Tu curso: {anos} y {custo}.', r_curso0: 'Tu carrera: {anos}.', umAno: '1 año', nAnos: '{n} años',
+      r_curso: 'Tu carrera: {anos} y {custo}.', r_curso0: 'Tu carrera: {anos}.', umAno: '1 año', nAnos: '{n} años',
       r_frase: 'Para cuando te gradúes, la tarea de software que la IA resuelve en la mitad de los intentos duplica su tamaño {f} si la IA desacelera, {m} al ritmo promedio desde 2019 y {a} al ritmo de la prueba de 2026.',
       vezes: 'veces', vez: 'vez', erro: 'Ingresa una duración de medio año a 8 años y una cuota mensual de cero o más.'
   };
@@ -176,7 +176,7 @@ loc: 'es-AR', contaNossa: '* cálculo propio, con un alza del 432%', u375: '375.
     humanoides: function (L) {
       var h = DADOS.humanoides, v = [sem1de2025(), h.sem1_2026, h.previsao_2030 / 2], r = [L.u47, L.u25, L.u375], e = [L.s25, L.s26, L.p30], s = '';
       v.forEach(function (n, i) {
-        var a = Math.max(2, n / 375000 * 200), cx = 66 + i * 134, partes = e[i].split(/ (?=de 20|of 20|del? 20|por|média|average|per|promedio)/);
+        var a = Math.max(2, n / 375000 * 200), cx = 66 + i * 134, partes = e[i].split(/ (?=de 20|of 20|del? 20|por|per)/);
         s += '<rect class="' + (i === 2 ? 'g-prev' : 'g-b1') + '" x="' + (cx - 42) + '" y="' + (BASE - a) + '" width="84" height="' + a + '" rx="' + Math.min(4, a / 2) + '" data-at="' + i + '"/>' +
           t(cx, BASE - a - 12, r[i], { a: 'middle', c: i === 2 ? 'g-n2' : 'g-f', at: i }) + partes.map(function (p, k) { return t(cx, 302 + k * 18, p, { a: 'middle', c: 'g-m' }); }).join('');
       });
