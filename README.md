@@ -43,7 +43,7 @@ O que gasta IA: nada no kit. A IA só entra se você usar o pedido, no seu plano
 
 ### Como a conta funciona
 
-`dobras = parte inteira de (meses de curso ÷ meses para dobrar)`, em três ritmos: 12 meses (hipótese nossa, se a IA frear), 6,2 meses (média do METR desde 2019, 187,8 dias) e 3,6 meses (METR, novembro de 2026). É conta, não previsão, e o METR mede só tarefas de software, com acerto em metade das vezes.
+`dobras = parte inteira de (meses de curso ÷ meses para dobrar)`, em três ritmos: 12 meses (hipótese nossa, se a IA frear), 6,2 meses (média do METR desde 2019, 187,8 dias, teste TH1.1) e 3,6 meses (METR, novembro de 2026, testes TH1.1 e TH2 juntos). É conta, não previsão, e o METR mede só tarefas de software, com acerto em metade das vezes.
 
 ## O processo, do início ao fim
 
@@ -60,7 +60,7 @@ O que gasta IA: nada no kit. A IA só entra se você usar o pedido, no seu plano
 
 ## Fontes
 
-- Renda por pessoa e adoção de tecnologia: Our World in Data. Uso do ChatGPT: Pew Research Center, 2026.
+- PIB por pessoa e adoção de tecnologia: Our World in Data. Uso do ChatGPT: Pew Research Center, 2026.
 - Tamanho da tarefa que a IA resolve: METR (CC BY 4.0). Queda do preço: Epoch AI, 2025.
 - Emprego de jovens: Stanford Digital Economy Lab, agosto de 2026.
 - Humanoides: IDC, pelo TechNode, setembro de 2026; IFR, 2026.

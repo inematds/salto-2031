@@ -302,9 +302,11 @@
 #conta-form input{font:800 1.3rem Sora,sans-serif;padding:10px 14px;border-radius:10px;border:1px solid var(--dash);background:var(--bg);color:var(--txt);width:100%;min-width:0}
 .conta-saida{font:600 clamp(1.05rem,2.2vw,1.25rem)/1.5 Sora,sans-serif;margin:0 0 18px}.conta-saida.ruim{color:var(--bad)}
 .barras{display:grid;gap:14px;margin-bottom:16px}.barra{display:grid;grid-template-columns:260px 1fr 92px;gap:14px;align-items:center}.barra span{color:var(--mut);font-size:.95rem}.barra i{display:flex;flex-wrap:wrap;gap:4px}.barra u{width:18px;height:26px;border-radius:4px;background:var(--gf);text-decoration:none}.barra b{font:800 1.15rem Sora,sans-serif}
+.rc{display:none}.exemplo{margin:0 0 20px;border-left:5px solid #FACC15}.numero b{font-size:1.55rem;white-space:nowrap}
 .ver{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:18px}.ver summary{cursor:pointer;font-weight:600}.ver ul{padding-left:1.1rem;margin-top:10px;display:grid;gap:8px}
 .q-img{width:100%;height:auto;max-width:760px;aspect-ratio:3/2;object-fit:cover;border-radius:12px;margin:6px 0 16px}
 @media(max-width:640px){#conta-form{grid-template-columns:1fr}.barra{grid-template-columns:1fr auto;gap:6px 12px}.barra span{grid-column:1/-1}.conta{padding:18px}}
+@media(max-width:560px){#jeitos .tabela{min-width:0;display:block}#jeitos .tabela thead{display:none}#jeitos .tabela tbody,#jeitos .tabela tr{display:block}#jeitos .tabela tr{padding:14px;border-top:1px solid var(--line)}#jeitos .tabela th,#jeitos .tabela td{display:block;border:0;padding:3px 0}#jeitos .tabela tbody th{font:800 1.05rem Sora,sans-serif}#jeitos .rc{display:inline}#jeitos .tabela-wrap{background:none}#jeitos .tabela-wrap::before,#jeitos .tabela-wrap::after{display:none}}
 @media(prefers-reduced-motion:reduce){.scan .gr [data-at]{transition:none}}
 </style>
 </head>
@@ -390,7 +392,7 @@
 <article class="passo">
 <header><span class="n">2</span><h3>Faça a sua conta</h3></header>
 <div class="quem"><span class="tag">Você</span><p>Diga quantos anos dura o seu curso e quanto custa por mês.</p></div>
-<div class="quem"><span class="tag prog">O programa</span><p>Mostra quanto você vai investir e quantas vezes a IA dobra de alcance até lá.</p></div>
+<div class="quem"><span class="tag prog">O programa</span><p>Mostra quanto você vai investir e quantas vezes o alcance da IA dobraria até lá, em três ritmos.</p></div>
 <p class="porque"><span>Por quê</span> O salto da humanidade é distante. O salto até a sua formatura tem data.</p>
 </article>
 <article class="passo">
@@ -413,8 +415,8 @@
 <p class="num">Gráfico 1 · medido e estimado</p>
 <h3>Por 1.800 anos, quase nada mudou</h3>
 <p class="bom">O seu tataravô viveu quase como o tataravô dele. Você, não.</p>
-<p>A renda média por pessoa no mundo era de US$ 1.100 no ano 1 e de US$ 1.500 em 1820. De 1970 até 2025, saltou de US$ 8.200 para US$ 21.900 (<a href="https://ourworldindata.org/grapher/global-average-gdp-per-capita-over-the-long-run.png" target="_blank" rel="noopener">Our World in Data</a>, já sem a inflação; os valores antigos são estimativas de historiadores).</p>
-<p>As regras de como estudar, trabalhar e se aposentar nasceram nesse mundo mais lento. E ainda é por elas que muita gente planeja a vida.</p>
+<p>A linha é o PIB por pessoa: tudo o que o mundo produz em um ano, dividido por todo mundo. Era de 1.100 no ano 1 e de 1.500 em 1820. De 1970 até 2025, saltou de 8.200 para 21.900 (<a href="https://ourworldindata.org/grapher/global-average-gdp-per-capita-over-the-long-run.png" target="_blank" rel="noopener">Our World in Data</a>, em dólares internacionais, que descontam a inflação e a diferença de preços entre os países; os valores antigos são estimativas de historiadores).</p>
+<p>As regras que nos regem nasceram nesse mundo mais lento: escolher a profissão aos 18, estudar uns 4 anos, trabalhar 35 e se aposentar. Esse roteiro só funciona se a profissão durar mais que você.</p>
 <p class="analogia"><b>Como no dia a dia:</b> é uma estrada reta por 1.800 quilômetros que, no fim, vira uma parede. Nós nascemos na parede e achamos que a estrada sempre foi assim.</p>
 </div>
 </article>
@@ -425,20 +427,20 @@
 <p class="num">Gráfico 2 · medido nos EUA</p>
 <h3>Adaptar-se levava uma vida</h3>
 <p class="bom">O telefone deu 40 anos para as pessoas se acostumarem. O ChatGPT deu 3.</p>
-<p>As barras mostram os anos para uma novidade ir de cerca de 10% a cerca de 44% das casas (<a href="https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states.png" target="_blank" rel="noopener">Our World in Data</a>). O ChatGPT foi contado de um jeito mais duro, desde o zero: em pouco mais de 3 anos, 44% dos adultos já usavam (<a href="https://www.pewresearch.org/chart/the-share-of-americans-who-say-they-use-chatgpt-has-more-than-doubled-since-2023/" target="_blank" rel="noopener">Pew, fevereiro de 2026</a>).</p>
+<p>As barras mostram os anos para uma novidade ir de cerca de 10% a cerca de 44% das casas (<a href="https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states.png" target="_blank" rel="noopener">Our World in Data</a>). O ChatGPT vem separado porque a medida é outra: conta desde o zero, e conta adultos, não casas. Em pouco mais de 3 anos, 44% deles já usavam (<a href="https://www.pewresearch.org/chart/the-share-of-americans-who-say-they-use-chatgpt-has-more-than-doubled-since-2023/" target="_blank" rel="noopener">Pew, fevereiro de 2026</a>).</p>
 <p>No trabalho, a troca foi ainda mais lenta. O campo caiu de 41% para 1,9% dos empregos nos EUA ao longo de um século (<a href="https://ers.usda.gov/sites/default/files/_laserfiche/publications/44197/13566_eib3_1_.pdf" target="_blank" rel="noopener">USDA</a>). Deu tempo de o filho do agricultor virar operário e o neto virar contador.</p>
 <p class="analogia"><b>Como no dia a dia:</b> antes, quem mudava de profissão era o seu filho. Agora é você, talvez mais de uma vez.</p>
 </div>
 </article>
 
 <article class="jeito-l">
-<div class="scan" data-cena="4" data-ms="1200"><div class="ctl"><span>Tamanho da tarefa que a IA resolve</span><button data-btn="" type="button">Pausar</button></div><div data-g="tarefa"></div></div>
+<div class="scan" data-cena="4" data-ms="1200"><div class="ctl"><span>Tarefa de software, 50% de acerto</span><button data-btn="" type="button">Pausar</button></div><div data-g="tarefa"></div></div>
 <div class="jl-txt">
 <p class="num">Gráfico 3 · medido</p>
 <h3>De 4 minutos a 12 horas, antes da formatura</h3>
 <p class="bom">Quem entrou na faculdade em 2023 e se forma agora estudou durante este gráfico inteiro.</p>
 <p>O instituto METR mede o tamanho da tarefa de software que a IA resolve sozinha, contado pelo tempo que um especialista levaria. Em março de 2023, eram 4 minutos. Em fevereiro de 2026, 12 horas (<a href="https://metr.org/time-horizons/" target="_blank" rel="noopener">METR</a>). O último ponto passa de 16 horas, onde o próprio teste já perde a precisão.</p>
-<p>Em novembro de 2026, o METR calculou que esse tamanho dobra a cada 3,6 meses (<a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">relatório</a>).</p>
+<p>Em novembro de 2026, somando uma bateria de testes mais difícil, o METR calculou que o tamanho dobra a cada 3,6 meses (<a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">relatório</a>).</p>
 <p class="analogia"><b>Como no dia a dia:</b> é um estagiário que em 2023 respondia a um e-mail e hoje toca um dia e meio de trabalho. Ele ainda erra: a régua do teste é acertar metade das vezes.</p>
 </div>
 </article>
@@ -461,7 +463,7 @@
 <p class="num">Gráfico 5 · medido</p>
 <h3>Quem só tem o livro sente primeiro</h3>
 <p class="bom">A porta de entrada está fechando para quem chega apenas com teoria.</p>
-<p>Nos EUA, o emprego de jovens nas profissões mais expostas à IA está 19% abaixo do que estaria se tivesse acompanhado as menos expostas. Um ano antes, eram 15% (<a href="https://digitaleconomy.stanford.edu/news/canariesaug26/" target="_blank" rel="noopener">Stanford, agosto de 2026</a>).</p>
+<p>Nos EUA, o emprego de jovens nas profissões mais expostas à IA está 19% abaixo do que estaria se tivesse acompanhado as menos expostas. São, principalmente, contratações que não vieram, mais do que demissões. Um ano antes, eram 15% (<a href="https://digitaleconomy.stanford.edu/news/canariesaug26/" target="_blank" rel="noopener">Stanford, agosto de 2026</a>).</p>
 <p>O detalhe que importa: caiu onde o trabalho usa conhecimento que se aprende em livro e aula. E subiu, para quem tem experiência, onde o trabalho depende do que só se aprende fazendo. Stanford avisa que ainda não prova que a causa é a IA, e que não vê perda geral de empregos.</p>
 <p class="analogia"><b>Como no dia a dia:</b> a receita do bolo está em todo lugar. Quem sente o ponto da massa com a mão continua sendo chamado.</p>
 </div>
@@ -470,10 +472,10 @@
 <article class="jeito-l">
 <div class="scan" data-cena="3" data-ms="1300"><div class="ctl"><span>Humanoides enviados no mundo</span><button data-btn="" type="button">Pausar</button></div><div data-g="humanoides"></div></div>
 <div class="jl-txt">
-<p class="num">Gráfico 6 · medido, com previsão tracejada</p>
+<p class="num">Gráfico 6 · medido, conta nossa* e previsão tracejada</p>
 <h3>Depois da cabeça, o corpo</h3>
 <p class="bom">A IA pegou a tela. O humanoide é a IA ganhando mãos e pernas.</p>
-<p>No 1º semestre de 2026 foram enviados quase 25 mil robôs humanoides, 5 vezes mais que um ano antes. A IDC prevê mais de 750 mil só em 2030 (<a href="https://technode.com/2026/09/29/china-accounts-for-77-9-of-global-humanoid-robot-shipments-in-h1-idc-says/" target="_blank" rel="noopener">TechNode, setembro de 2026</a>). Já existe modelo a partir de US$ 4.900, sem frete nem imposto (<a href="https://www.unitree.com/R1" target="_blank" rel="noopener">Unitree</a>).</p>
+<p>No 1º semestre de 2026 foram enviados quase 25 mil robôs humanoides, 5 vezes mais que um ano antes. A IDC prevê mais de 750 mil em 2030, o que dá uns 375 mil por semestre (<a href="https://technode.com/2026/09/29/china-accounts-for-77-9-of-global-humanoid-robot-shipments-in-h1-idc-says/" target="_blank" rel="noopener">TechNode, setembro de 2026</a>). Já existe modelo a partir de US$ 4.900, sem frete nem imposto (<a href="https://www.unitree.com/R1" target="_blank" rel="noopener">Unitree</a>).</p>
 <p>Enviado não quer dizer trabalhando: muitos ainda dependem de uma pessoa no controle remoto (<a href="https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent" target="_blank" rel="noopener">IFR</a>). É aqui que ainda existe tempo.</p>
 <p class="analogia"><b>Como no dia a dia:</b> é o celular tijolão. Caro, limitado, meio ridículo. E ninguém mais riu dez anos depois.</p>
 </div>
@@ -491,30 +493,30 @@
 <div class="barras">
 <div class="barra" id="b-freia"><span>Se a IA frear (dobra a cada 12 meses, hipótese nossa)</span><i aria-hidden="true"></i><b></b></div>
 <div class="barra" id="b-media"><span>Na média desde 2019 (6,2 meses)</span><i aria-hidden="true"></i><b></b></div>
-<div class="barra" id="b-atual"><span>No ritmo medido em 2026 (3,6 meses)</span><i aria-hidden="true"></i><b></b></div>
+<div class="barra" id="b-atual"><span>No ritmo do teste de novembro de 2026 (3,6 meses)</span><i aria-hidden="true"></i><b></b></div>
 </div>
-<p class="mut">Cada quadrado é uma vez que a tarefa dobra de tamanho. Quatro quadrados já são 16 vezes mais. É uma conta, não uma previsão: ninguém garante o ritmo dos próximos anos, e a medida é só de tarefas de software.</p>
+<p class="mut">Cada quadrado é uma dobra completa. Quatro quadrados já são 16 vezes mais. É uma conta, não uma previsão, e <strong>não mede quanto do seu trabalho a IA fará</strong>: o teste é só de tarefas de software. Os dois últimos ritmos vêm de versões diferentes do teste do METR.</p>
 </div>
 
 <div class="tabela-wrap">
 <table class="tabela">
 <thead><tr><th>Leitura do INEMA</th><th>O que a máquina já alcança</th><th>O que ainda segura</th><th>A sua oportunidade</th></tr></thead>
 <tbody>
-<tr><th>Trabalho intelectual</th><td>pesquisar, resumir, calcular, escrever a primeira versão</td><td>responder pelo resultado, conhecer o cliente, decidir sem manual</td><td>entregar sozinho o que pedia uma equipe</td></tr>
-<tr><th>Rotina de escritório</th><td>digitar, conferir, preencher, responder o de sempre</td><td>resolver a exceção, falar com quem está nervoso</td><td>ser quem monta e vigia a automação</td></tr>
-<tr><th>Rotina física</th><td>caixa igual, peça igual, lugar organizado (em teste)</td><td>lugar bagunçado, objeto mole, improviso</td><td>aprender a operar e corrigir robôs antes dos outros</td></tr>
-<tr><th>Ofício e cuidado</th><td>orçamento, agenda, dúvida técnica</td><td>mão, presença, confiança</td><td>usar a IA para atender mais e melhor</td></tr>
+<tr><th>Trabalho intelectual</th><td><b class="rc">A máquina alcança: </b>pesquisar, resumir, calcular, escrever a primeira versão</td><td><b class="rc">Ainda segura: </b>responder pelo resultado, conhecer o cliente, decidir sem manual</td><td><b class="rc">Sua oportunidade: </b>entregar sozinho o que pedia uma equipe</td></tr>
+<tr><th>Rotina de escritório</th><td><b class="rc">A máquina alcança: </b>digitar, conferir, preencher, responder o de sempre</td><td><b class="rc">Ainda segura: </b>resolver a exceção, falar com quem está nervoso</td><td><b class="rc">Sua oportunidade: </b>ser quem monta e vigia a automação</td></tr>
+<tr><th>Rotina física</th><td><b class="rc">A máquina alcança: </b>caixa igual, peça igual, lugar organizado (em teste)</td><td><b class="rc">Ainda segura: </b>lugar bagunçado, objeto mole, improviso</td><td><b class="rc">Sua oportunidade: </b>aprender a operar e corrigir robôs antes dos outros</td></tr>
+<tr><th>Ofício e cuidado</th><td><b class="rc">A máquina alcança: </b>orçamento, agenda, dúvida técnica</td><td><b class="rc">Ainda segura: </b>mão, presença, confiança</td><td><b class="rc">Sua oportunidade: </b>usar a IA para atender mais e melhor</td></tr>
 </tbody>
 </table>
 </div>
 <details class="ver"><summary>Os números de cada gráfico, em tabela</summary>
 <ul>
-<li><b>1. Renda por pessoa:</b> ano 1, US$ 1.100 · 1500, US$ 1.300 · 1820, US$ 1.500 · 1900, US$ 3.100 · 1970, US$ 8.200 · 2000, US$ 12.800 · 2025, US$ 21.900.</li>
+<li><b>1. PIB por pessoa, em dólares internacionais de 2021:</b> ano 1, 1.100 · 1500, 1.300 · 1820, 1.500 · 1900, 3.100 · 1970, 8.200 · 2000, 12.800 · 2025, 21.900.</li>
 <li><b>2. Anos para ir de 10% a quase metade das casas:</b> telefone 40 · eletricidade 16 · computador 14 · internet 8 · celular 7 · rádio 5 · redes sociais 4 · ChatGPT 3,2, contado do zero.</li>
 <li><b>3. Tarefa que a IA resolve:</b> março de 2023, 4 min · junho de 2024, 11 min · fevereiro de 2025, 1 h · agosto de 2025, 3 h 23 min · dezembro de 2025, 5 h 52 min · fevereiro de 2026, 12 h · abril de 2026, 17 h 25 min, já fora da faixa confiável.</li>
 <li><b>4. Preço:</b> R$ 1.000 · R$ 25 · R$ 0,63, com queda de 40 vezes por ano.</li>
 <li><b>5. Jovens nas profissões expostas:</b> 15% abaixo em julho de 2025 · 19% abaixo em junho de 2026.</li>
-<li><b>6. Humanoides:</b> cerca de 4.700 no 1º semestre de 2025 (conta nossa a partir da alta de 432,1%) · quase 25.000 no 1º semestre de 2026 · mais de 750.000 previstos para 2030.</li>
+<li><b>6. Humanoides:</b> cerca de 4.700 no 1º semestre de 2025 (conta nossa a partir da alta de 432,1%) · quase 25.000 no 1º semestre de 2026 · mais de 750.000 previstos para o ano de 2030, ou 375.000 por semestre em média.</li>
 </ul>
 </details>
 </div></section>
@@ -584,6 +586,8 @@
 </ul>
 </div>
 </div>
+<div class="bloco exemplo"><h3>Um exemplo: o escritório de contabilidade</h3>
+<p>A IA lê o extrato e casa os lançamentos. Aponta a nota fiscal que não bate. Escreve o e-mail para o cliente. Continua com você: decidir se a diferença é erro ou problema sério, ligar para o cliente que está nervoso e assinar a entrega. A oportunidade está nas horas que sobraram: avisar a padaria, antes do fim do mês, de que o caixa não fecha. Antes, só cliente grande tinha isso.</p></div>
 <p class="analogia"><b>Como no dia a dia:</b> quando todo mundo ganhou uma câmera no celular, foto deixou de ser raridade. Quem tinha o que mostrar ganhou o mundo.</p>
 </div>
 </div></section>
@@ -595,7 +599,7 @@
 <div class="tres-c">
 <div class="bloco"><h3>🧠 IA por assinatura</h3><p class="mut">A sua IA lê o pedido, faz perguntas e monta o plano. Gasta o limite de uso do seu plano, mesmo o gratuito.</p></div>
 <div class="bloco"><h3>⚙️ Programa na sua máquina</h3><p class="mut">Os gráficos e a conta rodam no seu navegador.</p></div>
-<div class="bloco"><h3>🔌 API de serviço</h3><p class="mut">Nenhuma. Nada do que você digita é enviado.</p></div>
+<div class="bloco"><h3>🔌 API de serviço</h3><p class="mut">API é a ligação paga entre programas. Aqui não há nenhuma: nada do que você digita é enviado.</p></div>
 </div>
 <table class="tabela">
 <tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
@@ -630,7 +634,7 @@
 
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">Na prática</p>
-<h2>Descubra o que sobra de você quando todo mundo sabe tudo</h2>
+<h2>Descubra o que continua dependendo de você</h2>
 <ol class="tres">
 <li><p>Abra a IA que você já usa, numa conversa nova.</p></li>
 <li><p>Cole o pedido e responda às perguntas dela, uma por vez.</p></li>
@@ -644,12 +648,12 @@
 </div>
 <pre id="pedidoTxt">Quero me preparar para o salto da IA e dos robôs. Faça comigo, em linguagem simples, uma etapa por vez, e espere a minha resposta antes de seguir.
 
-1. Pergunte o que eu faço ou estudo, em que cidade, quanto tempo e dinheiro invisto por mês em estudo, e quais são as 10 tarefas que mais ocupam a minha semana.
-2. Coloque cada tarefa em um destes grupos e explique por quê em uma linha:
+1. Pergunte o que eu faço ou estudo, em que cidade, quanto tempo e dinheiro invisto por mês em estudo, e quais são as 10 tarefas que mais ocupam a minha semana. Se eu estudo, peça a lista de matérias do curso. Avise para eu não colocar nome, documento nem dado de cliente.
+2. Monte uma tabela com quatro colunas: tarefa, grupo, por quê, e o que uma pessoa precisa conferir. Os grupos são:
    A. A IA já faz: usa conhecimento que está em livro, manual ou internet.
    B. Ainda depende de mim: prática, presença, confiança, decisão ou responsabilidade.
    C. Depende das mãos: diga se é repetida em lugar organizado (robô chega antes) ou com improviso (robô chega depois).
-3. Mostre o que no meu curso ou estudo é conteúdo que eu consigo quase de graça e o que vale pagar: prática, laboratório, estágio, contatos ou diploma exigido por lei.
+3. Com base só nas matérias que eu listei, mostre o que é conteúdo que eu consigo quase de graça e o que vale pagar: prática, laboratório, estágio, contatos ou diploma exigido por lei.
 4. Sugira 3 problemas reais de pessoas perto de mim que eu poderia resolver usando a IA como equipe. Pergunte qual eu escolho.
 5. Monte um plano de 30 dias com esse problema: uma entrega por semana, para uma pessoa de verdade usar, e como eu sei se deu certo.
 
@@ -674,10 +678,10 @@ Regras: não invente número nem data. Diga quando algo for opinião ou previsã
 <p class="kicker">Medido</p>
 <h2>Os números que não dá para desver</h2>
 <div class="numeros">
-<div class="numero"><b>4 min → 12 h</b><span>tamanho da tarefa de software que a IA resolve em metade das tentativas, de março de 2023 a fevereiro de 2026 (METR).</span></div>
-<div class="numero"><b>40 → 3 anos</b><span>o telefone, de 10% a quase metade das casas; o ChatGPT, do zero a quase metade dos adultos, nos EUA (Our World in Data e Pew).</span></div>
+<div class="numero"><b>4 min a 12 h</b><span>tamanho da tarefa de software que a IA resolve em metade das tentativas, de março de 2023 a fevereiro de 2026 (METR).</span></div>
+<div class="numero"><b>40 × 3 anos</b><span>o telefone, de 10% a quase metade das casas; o ChatGPT, do zero a quase metade dos adultos, nos EUA (Our World in Data e Pew).</span></div>
 <div class="numero"><b>−19%</b><span>emprego de jovens nas profissões mais expostas à IA, comparado às menos expostas, nos EUA (Stanford, agosto de 2026).</span></div>
-<div class="numero"><b>5×</b><span>mais humanoides enviados no 1º semestre de 2026 do que um ano antes (IDC, pelo TechNode).</span></div>
+<div class="numero"><b>5×</b><span>os humanoides enviados no 1º semestre de 2026, comparados aos de um ano antes (IDC, pelo TechNode).</span></div>
 </div>
 <p class="sub fonte">Conferido em 22/12/2026. O link de cada fonte está ao lado do gráfico.</p>
 </div></section>

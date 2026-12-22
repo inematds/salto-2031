@@ -302,9 +302,11 @@
 #conta-form input{font:800 1.3rem Sora,sans-serif;padding:10px 14px;border-radius:10px;border:1px solid var(--dash);background:var(--bg);color:var(--txt);width:100%;min-width:0}
 .conta-saida{font:600 clamp(1.05rem,2.2vw,1.25rem)/1.5 Sora,sans-serif;margin:0 0 18px}.conta-saida.ruim{color:var(--bad)}
 .barras{display:grid;gap:14px;margin-bottom:16px}.barra{display:grid;grid-template-columns:260px 1fr 92px;gap:14px;align-items:center}.barra span{color:var(--mut);font-size:.95rem}.barra i{display:flex;flex-wrap:wrap;gap:4px}.barra u{width:18px;height:26px;border-radius:4px;background:var(--gf);text-decoration:none}.barra b{font:800 1.15rem Sora,sans-serif}
+.rc{display:none}.exemplo{margin:0 0 20px;border-left:5px solid #FACC15}.numero b{font-size:1.55rem;white-space:nowrap}
 .ver{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:18px}.ver summary{cursor:pointer;font-weight:600}.ver ul{padding-left:1.1rem;margin-top:10px;display:grid;gap:8px}
 .q-img{width:100%;height:auto;max-width:760px;aspect-ratio:3/2;object-fit:cover;border-radius:12px;margin:6px 0 16px}
 @media(max-width:640px){#conta-form{grid-template-columns:1fr}.barra{grid-template-columns:1fr auto;gap:6px 12px}.barra span{grid-column:1/-1}.conta{padding:18px}}
+@media(max-width:560px){#jeitos .tabela{min-width:0;display:block}#jeitos .tabela thead{display:none}#jeitos .tabela tbody,#jeitos .tabela tr{display:block}#jeitos .tabela tr{padding:14px;border-top:1px solid var(--line)}#jeitos .tabela th,#jeitos .tabela td{display:block;border:0;padding:3px 0}#jeitos .tabela tbody th{font:800 1.05rem Sora,sans-serif}#jeitos .rc{display:inline}#jeitos .tabela-wrap{background:none}#jeitos .tabela-wrap::before,#jeitos .tabela-wrap::after{display:none}}
 @media(prefers-reduced-motion:reduce){.scan .gr [data-at]{transition:none}}
 </style>
 </head>
@@ -390,40 +392,38 @@
 <div class="passos">
 <article class="passo">
 <header><span class="n">1</span><h3>Mira el salto</h3></header>
-<div class="quem"><span class="tag">Tú</span><p>Revisa los 6 gráficos. Te toma unos 5 minutos.</p></div>
-<p class="porque"><span>Por qué</span> Todo el mundo oye que "todo cambia rápido". Poca gente ha visto cuánto sube la curva.</p>
+<div class="quem"><span class="tag">Tú</span><p>Recorre los 6 gráficos. Te toma unos 5 minutos.</p></div>
+<p class="porque"><span>Por qué</span> Todo el mundo oye que "las cosas cambian rápido". Casi nadie ha visto cuánto sube la curva.</p>
 </article>
 <article class="passo">
 <header><span class="n">2</span><h3>Haz tus cuentas</h3></header>
-<div class="quem"><span class="tag">Tú</span><p>Indica cuántos años dura tu carrera y cuánto cuesta al mes.</p></div>
-<div class="quem"><span class="tag prog">El programa</span><p>Te muestra cuánto vas a invertir y cuántas veces se duplicará el alcance de la IA para entonces.</p></div>
-<p class="porque"><span>Por qué</span> El salto de la humanidad se siente lejano. El salto hasta que te gradúes tiene fecha.</p>
+<div class="quem"><span class="tag">Tú</span><p>Indica cuántos años duran tus estudios y cuánto cuestan al mes.</p></div>
+<div class="quem"><span class="tag prog">El programa</span><p>Muestra cuánto vas a invertir y cuántas veces se duplicaría el alcance de la IA hasta entonces, a tres ritmos distintos.</p></div>
+<p class="porque"><span>Por qué</span> El salto de la humanidad se siente lejano. El salto de aquí a tu graduación tiene fecha.</p>
 </article>
 <article class="passo">
-<header><span class="n">3</span><h3>Dale la vuelta a la situación</h3></header>
-<div class="quem"><span class="tag">Tú</span><p>Copia la instrucción y cuenta a qué te dedicas o qué estudias.</p></div>
-<div class="quem"><span class="tag">La IA</span><p>Divide tus tareas en tres grupos y arma un plan de 30 días para resolver un problema real.</p></div>
+<header><span class="n">3</span><h3>Dale la vuelta al juego</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Copia la instrucción y cuenta qué haces o qué estudias.</p></div>
+<div class="quem"><span class="tag">La IA</span><p>Divide tus tareas en tres grupos y arma un plan de 30 días para trabajar en un problema real.</p></div>
 <p class="porque"><span>Por qué</span> La misma máquina que te quita lo que te distingue te da un equipo que antes solo tenían las grandes empresas.</p>
 </article>
 </div>
 </div></section>
 
-
-
 <section id="jeitos"><div class="wrap">
 <p class="kicker">Los 6 gráficos</p>
-<h2>El salto: siglos de cambios lentos y, de pronto, todo se acelera</h2>
+<h2>El salto: siglos de cambio lento y, de pronto, todo se acelera</h2>
 <div class="jeitos-l">
 
 <article class="jeito-l">
 <div class="scan" data-cena="4" data-ms="1100"><div class="ctl"><span>Dos mil años en una línea</span><button data-btn="" type="button">Pausar</button></div><div data-g="renda"></div></div>
 <div class="jl-txt">
-<p class="num">Gráfico 1 · datos medidos y estimados</p>
+<p class="num">Gráfico 1 · medido y estimado</p>
 <h3>Durante 1.800 años, casi nada cambió</h3>
-<p class="bom">Tu tatarabuelo vivió casi igual que su propio tatarabuelo. Tú, en cambio, vives de otra manera.</p>
-<p>El ingreso promedio por persona en el mundo era de US$ 1.100 en el año 1 y de US$ 1.500 en 1820. De 1970 a 2025, saltó de US$ 8.200 a US$ 21.900 (<a href="https://ourworldindata.org/grapher/global-average-gdp-per-capita-over-the-long-run.png" target="_blank" rel="noopener">Our World in Data</a>, con cifras ajustadas por inflación. Los valores antiguos son estimaciones de historiadores).</p>
-<p>Las reglas sobre cómo estudiar, trabajar y jubilarse surgieron en ese mundo más lento. Mucha gente todavía planea su vida con esas reglas.</p>
-<p class="analogia"><b>Como en el día a día:</b> imagina una carretera recta durante 1.800 kilómetros que al final se levanta como una pared. Nacimos en la pared y creemos que la carretera siempre fue así.</p>
+<p class="bom">Tu tatarabuelo vivió casi igual que su tatarabuelo. A ti te tocó vivir de otra manera.</p>
+<p>La línea muestra el PIB por persona. Es todo lo que el mundo produce en un año, dividido entre todas las personas. Era de 1.100 en el año 1 y de 1.500 en 1820. De 1970 a 2025, saltó de 8.200 a 21.900 (<a href="https://ourworldindata.org/grapher/global-average-gdp-per-capita-over-the-long-run.png" target="_blank" rel="noopener">Our World in Data</a>, en dólares internacionales, que ajustan por la inflación y las diferencias de precios entre países. Las cifras más antiguas son estimaciones de historiadores).</p>
+<p>Las reglas que seguimos nacieron en ese mundo más lento. Elegir una profesión a los 18, estudiar unos 4 años, trabajar 35 y jubilarte. Ese plan solo funciona si tu profesión dura más que tú.</p>
+<p class="analogia"><b>Como en el día a día:</b> imagina una carretera recta durante 1.800 kilómetros que al final se convierte en una pared. Nacimos en la pared y creemos que la carretera siempre fue así.</p>
 </div>
 </article>
 
@@ -433,32 +433,32 @@
 <p class="num">Gráfico 2 · medido en EE. UU.</p>
 <h3>Adaptarse tomaba toda una vida</h3>
 <p class="bom">Con el teléfono, la gente tuvo 40 años para acostumbrarse. Con ChatGPT, tuvo 3.</p>
-<p>Las barras muestran cuántos años tardó una novedad en pasar de cerca del 10% a cerca del 44% de los hogares (<a href="https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states.png" target="_blank" rel="noopener">Our World in Data</a>). Para ChatGPT, la cuenta fue más exigente y empezó desde cero. En poco más de 3 años, el 44% de los adultos ya lo usaba (<a href="https://www.pewresearch.org/chart/the-share-of-americans-who-say-they-use-chatgpt-has-more-than-doubled-since-2023/" target="_blank" rel="noopener">Pew, febrero de 2026</a>).</p>
-<p>En el trabajo, el cambio fue aún más lento. En un siglo, los empleos agrícolas pasaron del 41% al 1,9% del total en EE. UU. (<a href="https://ers.usda.gov/sites/default/files/_laserfiche/publications/44197/13566_eib3_1_.pdf" target="_blank" rel="noopener">USDA</a>). Hubo tiempo para que el hijo del agricultor trabajara en una fábrica y el nieto se hiciera contador.</p>
-<p class="analogia"><b>Como en el día a día:</b> antes, quien cambiaba de profesión era tu hijo. Ahora te toca a ti, quizá más de una vez.</p>
+<p>Las barras muestran cuántos años tardó cada novedad en llegar de cerca del 10% a cerca del 44% de los hogares (<a href="https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states.png" target="_blank" rel="noopener">Our World in Data</a>). ChatGPT aparece aparte porque se mide de otra manera. Se cuenta desde cero y se mide el uso entre adultos. En poco más de 3 años, el 44% de ellos ya lo usaba (<a href="https://www.pewresearch.org/chart/the-share-of-americans-who-say-they-use-chatgpt-has-more-than-doubled-since-2023/" target="_blank" rel="noopener">Pew, febrero de 2026</a>).</p>
+<p>En el trabajo, el cambio fue aún más lento. En un siglo, el empleo en el campo pasó del 41% al 1,9% del total de empleos en EE. UU. (<a href="https://ers.usda.gov/sites/default/files/_laserfiche/publications/44197/13566_eib3_1_.pdf" target="_blank" rel="noopener">USDA</a>). Hubo tiempo para que el hijo del agricultor se hiciera obrero y el nieto, contador.</p>
+<p class="analogia"><b>Como en el día a día:</b> antes, tu hijo era quien cambiaba de profesión. Ahora te toca a ti, quizás más de una vez.</p>
 </div>
 </article>
 
 <article class="jeito-l">
-<div class="scan" data-cena="4" data-ms="1200"><div class="ctl"><span>Tamaño de la tarea que resuelve la IA</span><button data-btn="" type="button">Pausar</button></div><div data-g="tarefa"></div></div>
+<div class="scan" data-cena="4" data-ms="1200"><div class="ctl"><span>Tarea de software, 50% de aciertos</span><button data-btn="" type="button">Pausar</button></div><div data-g="tarefa"></div></div>
 <div class="jl-txt">
 <p class="num">Gráfico 3 · medido</p>
-<h3>De 4 minutos a 12 horas antes de graduarte</h3>
-<p class="bom">Quienes entraron a la universidad en 2023 y se gradúan ahora estudiaron durante todo el período del gráfico.</p>
-<p>El instituto METR mide el tamaño de las tareas de software que la IA resuelve por sí sola. Lo mide según el tiempo que tardaría un especialista. En marzo de 2023, eran 4 minutos. En febrero de 2026, 12 horas (<a href="https://metr.org/time-horizons/" target="_blank" rel="noopener">METR</a>). El último punto supera las 16 horas. A partir de ahí, la prueba pierde precisión.</p>
-<p>En noviembre de 2026, METR calculó que ese tamaño se duplica cada 3,6 meses (<a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">informe</a>).</p>
-<p class="analogia"><b>Como en el día a día:</b> imagina a un practicante que en 2023 respondía un correo y hoy se encarga de un día y medio de trabajo. Todavía se equivoca. La prueba mide qué tarea logra resolver la mitad de las veces.</p>
+<h3>De 4 minutos a 12 horas, antes de graduarte</h3>
+<p class="bom">Quienes empezaron la universidad en 2023 y se gradúan ahora estudiaron durante todo el período del gráfico.</p>
+<p>El instituto METR mide qué tan grande es la tarea de software que la IA puede resolver por sí sola. Para medirla, usa el tiempo que le tomaría a un especialista. En marzo de 2023, eran 4 minutos. En febrero de 2026, 12 horas (<a href="https://metr.org/time-horizons/" target="_blank" rel="noopener">METR</a>). El último punto supera las 16 horas. A partir de ahí, la prueba pierde precisión.</p>
+<p>En noviembre de 2026, tras incorporar una serie de pruebas más difíciles, METR calculó que el tamaño de la tarea se duplica cada 3,6 meses (<a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">informe</a>).</p>
+<p class="analogia"><b>Como en el día a día:</b> imagina a alguien en prácticas que en 2023 respondía un correo y hoy se encarga de un día y medio de trabajo. Todavía se equivoca. La prueba mide las tareas que logra resolver la mitad de las veces.</p>
 </div>
 </article>
 
 <article class="jeito-l">
 <div class="scan" data-cena="3" data-ms="1300"><div class="ctl"><span>Si saber costara R$ 1.000</span><button data-btn="" type="button">Pausar</button></div><div data-g="preco"></div></div>
 <div class="jl-txt">
-<p class="num">Gráfico 4 · cálculo propio con la caída medida</p>
+<p class="num">Gráfico 4 · cálculo propio a partir de la caída observada</p>
 <h3>El precio de saber se desplomó</h3>
-<p class="bom">Cada respuesta cuesta cada vez menos. Tu mensualidad sigue igual.</p>
-<p>El precio de usar una IA con la misma precisión que GPT-4 en preguntas de ciencia de nivel de doctorado se redujo por un factor de 40 cada año (<a href="https://epoch.ai/data-insights/llm-inference-price-trends" target="_blank" rel="noopener">Epoch AI, marzo de 2025</a>). El gráfico aplica esa caída a un precio inicial de R$ 1.000. La caída varía mucho según la tarea.</p>
-<p>Cuando algo se vuelve casi gratis, tener mucho de eso deja de darte ventaja.</p>
+<p class="bom">El precio de una respuesta se desploma. Tu mensualidad sigue igual.</p>
+<p>El precio de usar una IA que iguala al GPT-4 en aciertos al responder preguntas de ciencia de nivel de doctorado se redujo 40 veces por año (<a href="https://epoch.ai/data-insights/llm-inference-price-trends" target="_blank" rel="noopener">Epoch AI, marzo de 2025</a>). El gráfico aplica esa caída a una cuenta de R$ 1.000. La caída varía mucho según la tarea.</p>
+<p>Cuando algo se vuelve casi gratis, tener mucho de eso deja de darte una ventaja sobre los demás.</p>
 <p class="analogia"><b>Como en el día a día:</b> conocer todas las rutas de la ciudad le daba ventaja a un taxista. Con el GPS, cualquiera llega.</p>
 </div>
 </article>
@@ -467,30 +467,30 @@
 <div class="scan" data-cena="3" data-ms="1400"><div class="ctl"><span>Jóvenes de 22 a 25 años, EE. UU.</span><button data-btn="" type="button">Pausar</button></div><div data-g="jovens"></div></div>
 <div class="jl-txt">
 <p class="num">Gráfico 5 · medido</p>
-<h3>Quienes solo saben la teoría lo sienten primero</h3>
-<p class="bom">Cada vez cuesta más conseguir el primer empleo si solo sabes la teoría.</p>
-<p>En EE. UU., el empleo juvenil en las profesiones más expuestas a la IA está un 19% por debajo de donde estaría si hubiera seguido la misma tendencia que en las menos expuestas. Un año antes, la diferencia era del 15% (<a href="https://digitaleconomy.stanford.edu/news/canariesaug26/" target="_blank" rel="noopener">Stanford, agosto de 2026</a>).</p>
-<p>El empleo cayó donde el trabajo se apoya en lo que aprendes en libros y clases. Para quienes tienen experiencia, subió en los trabajos que dependen de lo que solo se aprende con la práctica. Stanford señala que los datos aún no demuestran que la IA sea la causa y que no se observa una pérdida general de empleos.</p>
-<p class="analogia"><b>Como en el día a día:</b> la receta del pastel está en todas partes. A quien sabe reconocer con la mano cuándo la masa está lista, lo siguen llamando.</p>
+<h3>Quien solo tiene teoría lo siente primero</h3>
+<p class="bom">Cada vez cuesta más conseguir el primer empleo si llegas solo con teoría.</p>
+<p>En EE. UU., el empleo juvenil en las profesiones más expuestas a la IA está un 19% por debajo del nivel que tendría si hubiera seguido la misma tendencia que el de las menos expuestas. La brecha se debe sobre todo a que hubo menos contrataciones. Los despidos pesaron menos. Un año antes, la brecha era del 15% (<a href="https://digitaleconomy.stanford.edu/news/canariesaug26/" target="_blank" rel="noopener">Stanford, agosto de 2026</a>).</p>
+<p>El empleo cayó en trabajos que usan conocimientos que se aprenden en libros y clases. Subió para quienes tienen experiencia en trabajos que dependen de lo que solo se aprende con la práctica. Stanford aclara que el estudio aún no demuestra que la IA sea la causa y que no observa una pérdida general de empleos.</p>
+<p class="analogia"><b>Como en el día a día:</b> la receta del pastel está en todas partes. Siguen llamando a quien puede tocar la masa y saber si está lista.</p>
 </div>
 </article>
 
 <article class="jeito-l">
-<div class="scan" data-cena="3" data-ms="1300"><div class="ctl"><span>Robots humanoides enviados en todo el mundo</span><button data-btn="" type="button">Pausar</button></div><div data-g="humanoides"></div></div>
+<div class="scan" data-cena="3" data-ms="1300"><div class="ctl"><span>Envíos de humanoides en el mundo</span><button data-btn="" type="button">Pausar</button></div><div data-g="humanoides"></div></div>
 <div class="jl-txt">
-<p class="num">Gráfico 6 · medido, con proyección en línea discontinua</p>
+<p class="num">Gráfico 6 · datos medidos, cálculo propio* y pronóstico con línea discontinua</p>
 <h3>Después de la cabeza, el cuerpo</h3>
-<p class="bom">La IA ya llegó a la pantalla. Con los robots humanoides, gana manos y piernas.</p>
-<p>En el 1º semestre de 2026 se enviaron casi 25 mil robots humanoides, 5 veces más que un año antes. IDC prevé más de 750 mil solo en 2030 (<a href="https://technode.com/2026/09/29/china-accounts-for-77-9-of-global-humanoid-robot-shipments-in-h1-idc-says/" target="_blank" rel="noopener">TechNode, septiembre de 2026</a>). Ya hay un modelo desde US$ 4.900, sin contar el envío ni los impuestos (<a href="https://www.unitree.com/R1" target="_blank" rel="noopener">Unitree</a>).</p>
-<p>Una cosa es enviarlos y otra es ponerlos a trabajar. Muchos todavía necesitan que alguien los controle a distancia (<a href="https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent" target="_blank" rel="noopener">IFR</a>). Ahí todavía hay tiempo.</p>
-<p class="analogia"><b>Como en el día a día:</b> piensa en aquellos celulares del tamaño de un ladrillo. Eran caros, limitados y algo ridículos. Diez años después, ya nadie se reía.</p>
+<p class="bom">La IA ya llegó a la pantalla. Con los humanoides, gana manos y piernas.</p>
+<p>En el 1.º semestre de 2026 se enviaron casi 25 mil robots humanoides, 5 veces más que un año antes. IDC prevé más de 750 mil en 2030, unos 375 mil por semestre (<a href="https://technode.com/2026/09/29/china-accounts-for-77-9-of-global-humanoid-robot-shipments-in-h1-idc-says/" target="_blank" rel="noopener">TechNode, septiembre de 2026</a>). Ya hay un modelo desde US$ 4.900, sin contar el envío ni los impuestos (<a href="https://www.unitree.com/R1" target="_blank" rel="noopener">Unitree</a>).</p>
+<p>Muchos de los robots enviados todavía necesitan que alguien los maneje a distancia para poder trabajar (<a href="https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent" target="_blank" rel="noopener">IFR</a>). Ahí todavía queda tiempo.</p>
+<p class="analogia"><b>Como en el día a día:</b> piensa en aquellos celulares que parecían ladrillos. Eran caros, limitados y algo ridículos. Diez años después, ya nadie se reía.</p>
 </div>
 </article>
 </div>
 
 <div class="conta" id="conta">
-<h3>Ahora, tu salto: haz la cuenta para tu curso</h3>
-<p>Sirve para una carrera universitaria, un posgrado, una formación técnica o un curso largo. Todo lo que escribes se queda en tu dispositivo.</p>
+<h3>Ahora, tu salto: calcula cuánto te cuesta estudiar</h3>
+<p>Sirve para estudios universitarios, de posgrado, técnicos o cualquier curso largo. Todo lo que escribes se queda en tu dispositivo.</p>
 <form id="conta-form">
 <label>¿Cuántos años dura? <input inputmode="decimal" max="8" min="0.5" name="anos" step="0.5" type="number" value="4"/></label>
 <label>¿Cuánto cuesta al mes, en reales? <input inputmode="numeric" min="0" name="mensal" step="50" type="number" value="800"/></label>
@@ -499,30 +499,30 @@
 <div class="barras">
 <div class="barra" id="b-freia"><span>Si la IA pierde ritmo (se duplica cada 12 meses, según nuestra hipótesis)</span><i aria-hidden="true"></i><b></b></div>
 <div class="barra" id="b-media"><span>Al ritmo promedio desde 2019 (6,2 meses)</span><i aria-hidden="true"></i><b></b></div>
-<div class="barra" id="b-atual"><span>Al ritmo medido en 2026 (3,6 meses)</span><i aria-hidden="true"></i><b></b></div>
+<div class="barra" id="b-atual"><span>Al ritmo de la prueba de noviembre de 2026 (3,6 meses)</span><i aria-hidden="true"></i><b></b></div>
 </div>
-<p class="mut">Cada cuadrado indica que la tarea duplica su tamaño. Con cuatro cuadrados, la tarea es 16 veces mayor. Es un cálculo, no una proyección. Nadie puede garantizar el ritmo de los próximos años y la medición solo abarca tareas de software.</p>
+<p class="mut">Cada cuadro representa una duplicación. Con cuatro cuadros, ya son 16 veces más. El cálculo ilustra distintos ritmos de avance. La prueba solo evalúa tareas de software y <strong>no mide qué parte de tu trabajo hará la IA</strong>. Los dos últimos ritmos vienen de versiones distintas de la prueba de METR.</p>
 </div>
 
 <div class="tabela-wrap">
 <table class="tabela">
-<thead><tr><th>La lectura de INEMA</th><th>Lo que la máquina ya puede hacer</th><th>Lo que todavía le cuesta</th><th>Tu oportunidad</th></tr></thead>
+<thead><tr><th>Cómo lo ve INEMA</th><th>Lo que ya puede hacer la máquina</th><th>Lo que aún le cuesta</th><th>Tu oportunidad</th></tr></thead>
 <tbody>
-<tr><th>Trabajo intelectual</th><td>investigar, resumir, calcular, escribir el primer borrador</td><td>hacerse cargo del resultado, conocer al cliente, decidir sin un manual</td><td>hacer por tu cuenta lo que antes requería un equipo</td></tr>
-<tr><th>Rutina de oficina</th><td>teclear, revisar, llenar formularios, responder preguntas frecuentes</td><td>resolver casos fuera de lo común, hablar con alguien que está nervioso</td><td>configurar y supervisar la automatización</td></tr>
-<tr><th>Tareas físicas repetitivas</th><td>manipular cajas y piezas iguales en un lugar ordenado (en pruebas)</td><td>trabajar en un lugar desordenado, manipular objetos blandos, improvisar</td><td>aprender a manejar y corregir robots antes que los demás</td></tr>
-<tr><th>Oficios y cuidados</th><td>preparar presupuestos, organizar citas, aclarar dudas técnicas</td><td>la destreza manual, la presencia y la confianza</td><td>usar la IA para atender a más personas y darles un mejor servicio</td></tr>
+<tr><th>Trabajo intelectual</th><td><b class="rc">La máquina ya puede </b>investigar, resumir, calcular, escribir la primera versión</td><td><b class="rc">Aún le cuesta </b>hacerse cargo del resultado, conocer al cliente, decidir sin un manual</td><td><b class="rc">Tu oportunidad es </b>entregar por tu cuenta lo que antes requería un equipo</td></tr>
+<tr><th>Rutina de oficina</th><td><b class="rc">La máquina ya puede </b>teclear, revisar, llenar formularios, responder preguntas habituales</td><td><b class="rc">Aún le cuesta </b>resolver casos fuera de lo común, hablar con alguien que está alterado</td><td><b class="rc">Tu oportunidad es </b>configurar y supervisar la automatización</td></tr>
+<tr><th>Tareas físicas repetitivas</th><td><b class="rc">La máquina ya puede </b>manejar cajas y piezas iguales en un lugar ordenado (en pruebas)</td><td><b class="rc">Aún le cuesta </b>moverse en un lugar desordenado, manipular objetos blandos, improvisar</td><td><b class="rc">Tu oportunidad es </b>aprender a operar y reparar robots antes que los demás</td></tr>
+<tr><th>Oficios y cuidados</th><td><b class="rc">La máquina ya puede </b>preparar presupuestos, organizar citas, responder preguntas técnicas</td><td><b class="rc">Aún le cuesta </b>hacer el trabajo manual, estar presente, ganarse la confianza</td><td><b class="rc">Tu oportunidad es </b>usar la IA para atender a más personas y darles un mejor servicio</td></tr>
 </tbody>
 </table>
 </div>
 <details class="ver"><summary>Los datos de cada gráfico en una tabla</summary>
 <ul>
-<li><b>1. Ingreso por persona:</b> año 1, US$ 1.100 · 1500, US$ 1.300 · 1820, US$ 1.500 · 1900, US$ 3.100 · 1970, US$ 8.200 · 2000, US$ 12.800 · 2025, US$ 21.900.</li>
-<li><b>2. Años para pasar del 10% a casi la mitad de los hogares:</b> teléfono 40 · electricidad 16 · computadora 14 · internet 8 · celular 7 · radio 5 · redes sociales 4 · ChatGPT 3,2, medido desde cero.</li>
-<li><b>3. Tarea que resuelve la IA:</b> marzo de 2023, 4 min · junio de 2024, 11 min · febrero de 2025, 1 h · agosto de 2025, 3 h 23 min · diciembre de 2025, 5 h 52 min · febrero de 2026, 12 h · abril de 2026, 17 h 25 min, ya fuera del rango confiable.</li>
-<li><b>4. Precio:</b> R$ 1.000 · R$ 25 · R$ 0,63, con una reducción por un factor de 40 cada año.</li>
-<li><b>5. Jóvenes en las profesiones expuestas:</b> 15% por debajo en julio de 2025 · 19% por debajo en junio de 2026.</li>
-<li><b>6. Robots humanoides:</b> cerca de 4.700 en el 1º semestre de 2025 (cálculo propio a partir del aumento del 432,1%) · casi 25.000 en el 1º semestre de 2026 · más de 750.000 previstos para 2030.</li>
+<li><b>1. PIB por persona, en dólares internacionales de 2021.</b> Año 1, 1.100 · 1500, 1.300 · 1820, 1.500 · 1900, 3.100 · 1970, 8.200 · 2000, 12.800 · 2025, 21.900.</li>
+<li><b>2. Años para pasar del 10% a casi la mitad de los hogares.</b> Teléfono 40 · electricidad 16 · computadora 14 · internet 8 · celular 7 · radio 5 · redes sociales 4 · ChatGPT 3,2, desde cero.</li>
+<li><b>3. Tarea que resuelve la IA.</b> Marzo de 2023, 4 min · junio de 2024, 11 min · febrero de 2025, 1 h · agosto de 2025, 3 h 23 min · diciembre de 2025, 5 h 52 min · febrero de 2026, 12 h · abril de 2026, 17 h 25 min, ya fuera del rango confiable.</li>
+<li><b>4. Precio.</b> R$ 1.000 · R$ 25 · R$ 0,63, con una reducción de 40 veces por año.</li>
+<li><b>5. Jóvenes en las profesiones expuestas.</b> 15% por debajo en julio de 2025 · 19% por debajo en junio de 2026.</li>
+<li><b>6. Humanoides.</b> Cerca de 4.700 en el 1.º semestre de 2025 (cálculo propio a partir del aumento del 432,1%) · casi 25.000 en el 1.º semestre de 2026 · más de 750.000 previstos para 2030, o 375.000 por semestre en promedio.</li>
 </ul>
 </details>
 </div></section>
@@ -532,7 +532,7 @@
 <h2>Las tres preguntas que quedan después del susto</h2>
 <div class="questao">
 <h3 class="q-tit"><span>1</span>¿Entonces ya no vale la pena estudiar?</h3>
-<p class="sub">Sí, vale la pena. Lo que pierde valor es estudiar solo para memorizar. En Brasil, quienes tienen un título universitario todavía ganan, en promedio, 2,5 veces lo que ganan quienes solo terminaron la secundaria (<a href="https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/censo-da-educacao-superior/brasil-tem-recorde-de-estudantes-na-graduacao" target="_blank" rel="noopener">MEC e Inep, noviembre de 2026</a>). Esa cifra refleja lo que ganan quienes estudiaron en otra época. No garantiza lo que ganará quien se gradúe en 2031.</p>
+<p class="sub">Sí, vale la pena. Lo que pierde valor es estudiar solo para memorizar. En Brasil, quienes tienen estudios superiores todavía ganan, en promedio, 2,5 veces lo que ganan quienes solo terminaron la secundaria (<a href="https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/censo-da-educacao-superior/brasil-tem-recorde-de-estudantes-na-graduacao" target="_blank" rel="noopener">MEC e Inep, noviembre de 2026</a>). Pero esa cifra refleja lo que pasó con quienes estudiaron en un mundo distinto. No ofrece garantías a quienes se gradúen en 2031.</p>
 <img alt="Un diploma sobre la mesa, con una ola de luz que se eleva detrás" class="q-img" height="507" loading="lazy" src="../assets/q-estudar.jpg" width="760"/>
 <div class="duas">
 <div class="bloco">
@@ -540,82 +540,80 @@
 <ul class="lista">
 <li><div><strong>Aprender todo primero y practicar después.</strong><span>Para cuando empiezas a practicar, la herramienta ya cambió.</span></div></li>
 <li><div><strong>Pagar mucho por el contenido.</strong><span>Esa parte ahora cuesta casi nada.</span></div></li>
-<li><div><strong>Elegir una profesión porque tiene fama de ser segura.</strong><span>Esa fama viene de un mundo que está cambiando.</span></div></li>
+<li><div><strong>Elegir una profesión por su fama de segura.</strong><span>Esa seguridad se medía en un mundo que está desapareciendo.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
 <h3>Estudiar para dar el salto</h3>
 <ul class="lista sim">
 <li><div><strong>Practicar desde el primer mes.</strong><span>La IA te enseña justo cuando surge el problema.</span></div></li>
-<li><div><strong>Pagar por lo que la IA no te da.</strong><span>Laboratorios, prácticas profesionales, mentores, contactos y el registro que exige la ley.</span></div></li>
-<li><div><strong>Practicar con cien casos en vez de diez.</strong><span>La IA crea los casos, hace de cliente y te dice en qué te equivocaste ese mismo día.</span></div></li>
+<li><div><strong>Pagar por lo que la IA no puede darte.</strong><span>Acceso a un laboratorio, prácticas, un mentor, contactos y el registro que exige la ley.</span></div></li>
+<li><div><strong>Practicar con cien casos en vez de diez.</strong><span>La IA crea casos, hace de cliente y te señala el error ese mismo día.</span></div></li>
 </ul>
 </div>
 </div>
-<p class="analogia"><b>Como en el día a día:</b> nadie aprende a nadar leyendo sobre el agua. Ahora puedes llevar la lectura en el bolsillo y dedicarle más tiempo a la piscina.</p>
+<p class="analogia"><b>Como en el día a día:</b> nadie aprende a nadar leyendo sobre el agua. Ahora leer cuesta poco y te queda tiempo para meterte a la piscina.</p>
 </div>
 <div class="questao">
-<h3 class="q-tit"><span>2</span>¿Quienes hacen trabajos rutinarios están a salvo de los robots?</h3>
-<p class="sub">Por ahora, su trabajo sigue siendo necesario. Necesitamos gente que limpie, cargue, arme, cocine y haga entregas. Ningún robot a la venta hace todo eso por su cuenta. Pero ese margen de tiempo es limitado. Bill Gates prevé que los robots competirán por algunas tareas de construcción y hotelería antes de que termine esta década (<a href="https://rcpmag.com/articles/2026/08/28/bill-gates-take-on-jobs-and-ai.aspx" target="_blank" rel="noopener">RCP, agosto de 2026</a>).</p>
+<h3 class="q-tit"><span>2</span>¿Quienes hacen trabajos de rutina están a salvo de los robots?</h3>
+<p class="sub">Por ahora, su trabajo sigue siendo necesario. Necesitamos personas que limpien, carguen, armen, cocinen y hagan entregas. Ningún robot a la venta hace todo eso por su cuenta. Hay tiempo para prepararse, pero la situación puede cambiar. Bill Gates prevé que, antes de que termine esta década, los robots empezarán a competir por algunas tareas de la construcción y la hotelería (<a href="https://rcpmag.com/articles/2026/08/28/bill-gates-take-on-jobs-and-ai.aspx" target="_blank" rel="noopener">RCP, agosto de 2026</a>).</p>
 <img alt="Una trabajadora y un robot humanoide sostienen la misma caja en un almacén" class="q-img" height="507" loading="lazy" src="../assets/q-rotina.jpg" width="760"/>
 <div class="duas">
 <div class="bloco">
-<h3>Lo que llega primero</h3>
-<p>Tareas repetitivas en espacios ordenados y con objetos parecidos, como cajas en un almacén o piezas en una fábrica. Ahí se hacen las pruebas de hoy. Conoce cada robot en <a href="https://inematds.github.io/humanoides-sem-propaganda/guia/" target="_blank" rel="noopener">Humanoides sem Propaganda</a>.</p>
+<h3>Qué llega primero</h3>
+<p>Las tareas que se repiten en lugares ordenados y con objetos parecidos, como cajas en un almacén o piezas en una fábrica. Ahí se hacen las pruebas de hoy. Conoce cada robot en <a href="https://inematds.github.io/humanoides-sem-propaganda/guia/" target="_blank" rel="noopener">Humanoides sem Propaganda</a>.</p>
 </div>
 <div class="bloco">
 <h3>Cómo aprovechar ese tiempo</h3>
-<p>Quien conoce bien el oficio es la persona indicada para enseñarle a la máquina, supervisarla y repararla. Empieza con la IA en tu celular. Úsala para preparar un presupuesto, organizar tu agenda, entender un manual en otro idioma o revisar la foto de una falla.</p>
+<p>Quien conoce bien el trabajo está en la mejor posición para entrenar, supervisar y reparar la máquina cuando llegue. Empieza por usar la IA en el celular. Puedes preparar un presupuesto, organizar tu agenda, traducir un manual o mostrarle una foto de una falla.</p>
 </div>
 </div>
-<p class="analogia"><b>Como en el día a día:</b> cuando llegó el montacargas, quienes conocían el almacén y aprendieron a manejarlo se convirtieron en operadores.</p>
+<p class="analogia"><b>Como en el día a día:</b> cuando llegó el montacargas, quien conocía el almacén y aprendió a manejarlo se convirtió en operador.</p>
 </div>
 <div class="questao">
 <h3 class="q-tit"><span>3</span>¿Dónde está la oportunidad?</h3>
-<p class="sub">En el mismo cambio que nos asustó. Si todo el mundo tiene acceso al conocimiento, destaca quien elige un problema real y lo resuelve. Y nunca ha costado tan poco intentarlo.</p>
-<img alt="Una mujer frente a un prototipo que construyó sola en el taller" class="q-img" height="507" loading="lazy" src="../assets/q-oportunidade.jpg" width="760"/>
+<p class="sub">En lo mismo que causa el susto. Si todos tienen acceso al conocimiento, destaca quien elige un problema real y lo resuelve. Y nunca había costado tan poco intentarlo.</p>
+<img alt="Una mujer frente a un prototipo que construyó sola en su taller" class="q-img" height="507" loading="lazy" src="../assets/q-oportunidade.jpg" width="760"/>
 <div class="duas">
 <div class="bloco">
 <h3>Lo que ahora puede hacer una sola persona</h3>
 <ul class="lista sim">
 <li><div><strong>Crear un programa sin saber programar.</strong><span>Describes lo que necesitas, la IA escribe el código y lo pruebas con el cliente.</span></div></li>
-<li><div><strong>Tener ayuda especializada cuando la necesites.</strong><span>Un contrato, una declaración de impuestos, un proyecto o una traducción. La IA prepara la primera versión al momento y un profesional revisa lo importante.</span></div></li>
+<li><div><strong>Tener un especialista a mano.</strong><span>Para un contrato, un trámite de impuestos, un proyecto o un texto en otro idioma, tienes un borrador al instante. Un profesional revisa lo más delicado.</span></div></li>
 <li><div><strong>Probar una idea por semana.</strong><span>Antes, cada prueba requería un equipo, meses de trabajo y dinero.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
-<h3>Lo que ahora vale más</h3>
+<h3>Qué gana valor</h3>
 <ul class="lista sim">
-<li><div><strong>Saber qué problema vale la pena resolver.</strong><span>Quien vive el problema de cerca ve lo que la máquina no ve.</span></div></li>
-<li><div><strong>Dar la cara por el resultado.</strong><span>Alguien tiene que responder por lo que hizo la IA.</span></div></li>
-<li><div><strong>Ganarte la confianza de la gente.</strong><span>Eso no se puede descargar de internet.</span></div></li>
+<li><div><strong>Saber qué problema vale la pena resolver.</strong><span>Quien vive el problema a diario ve cosas que la máquina pasa por alto.</span></div></li>
+<li><div><strong>Dar tu firma.</strong><span>Alguien tiene que responder por lo que hizo la IA.</span></div></li>
+<li><div><strong>Ganarte la confianza de la gente.</strong><span>La confianza no se descarga de internet.</span></div></li>
 </ul>
 </div>
 </div>
-<p class="analogia"><b>Como en el día a día:</b> cuando todo el mundo tuvo una cámara en el celular, tomar fotos se volvió algo común. Quienes tenían algo que mostrar pudieron enseñárselo al mundo entero.</p>
+<div class="bloco exemplo"><h3>Un ejemplo de una oficina de contabilidad</h3>
+<p>La IA lee el estado de cuenta y compara los movimientos con los registros contables. Detecta la factura que no cuadra. Redacta el correo para el cliente. A ti te toca decidir si la diferencia es un error o un problema serio, llamar al cliente que está nervioso y firmar el trabajo. Con el tiempo que ganas, puedes avisarle a la panadería antes de fin de mes que la caja no cuadra. Antes, solo los clientes grandes recibían ese servicio.</p></div>
+<p class="analogia"><b>Como en el día a día:</b> cuando todos tuvieron una cámara en el celular, sacar fotos se volvió algo común. Quien tenía algo que mostrar pudo compartirlo con el mundo.</p>
 </div>
 </div></section>
 
-
-
 <section id="custos"><div class="wrap">
-<p class="kicker">Qué consume tu cuota de IA</p>
-<h2>Cuándo se usa IA, cuándo basta el programa y si hay una API</h2>
-<p class="sub">Los gráficos y el cálculo no consumen nada. La IA solo interviene si pegas la instrucción en tu IA, con el plan que ya usas.</p>
+<p class="kicker">Qué consume el límite de la IA</p>
+<h2>Cuándo se usa IA, cuándo basta el programa y cuándo se usa una API</h2>
+<p class="sub">Los gráficos y el cálculo no consumen nada. La IA solo interviene si pegas la instrucción en la IA que ya usas, con tu plan actual.</p>
 <div class="tres-c">
-<div class="bloco"><h3>🧠 IA por suscripción</h3><p class="mut">Tu IA lee la instrucción, hace preguntas y arma el plan. Eso consume parte de la cuota de tu plan, incluso si es gratuito.</p></div>
-<div class="bloco"><h3>⚙️ Programa en tu equipo</h3><p class="mut">Tu navegador genera los gráficos y hace el cálculo.</p></div>
-<div class="bloco"><h3>🔌 API de servicio</h3><p class="mut">Ninguna. No se envía nada de lo que escribes.</p></div>
+<div class="bloco"><h3>🧠 IA por suscripción</h3><p class="mut">Tu IA lee la instrucción, te hace preguntas y arma el plan. Esto cuenta para el límite de uso de tu plan, aunque sea gratuito.</p></div>
+<div class="bloco"><h3>⚙️ Programa en tu equipo</h3><p class="mut">Los gráficos y el cálculo se generan en tu navegador.</p></div>
+<div class="bloco"><h3>🔌 API de un servicio</h3><p class="mut">Una API es una conexión de pago entre programas. Aquí no se usa ninguna. Nada de lo que escribes se envía.</p></div>
 </div>
 <table class="tabela">
 <tr><th>Etapa</th><th>Quién la hace</th><th>Qué consume</th><th>Dónde se cambia el modelo</th></tr>
-<tr><td>Generar los gráficos y hacer el cálculo</td><td>⚙️ El programa</td><td>nada</td><td>no usa ningún modelo</td></tr>
-<tr><td>Separar tus tareas y armar el plan</td><td>🧠 la IA que abras</td><td>parte de la cuota de tu plan</td><td>en tu IA, porque el kit no elige el modelo</td></tr>
+<tr><td>Generar los gráficos y hacer el cálculo</td><td>⚙️ Programa</td><td>nada</td><td>no usa ningún modelo</td></tr>
+<tr><td>Organizar tus tareas y armar el plan</td><td>🧠 la IA que abras</td><td>parte del límite de uso de tu plan</td><td>en tu IA. El kit no elige el modelo.</td></tr>
 </table>
-<p class="sub">El kit no tiene ninguna variable para configurar el modelo ni ninguna clave de API.</p>
+<p class="sub">El kit no tiene variable de modelo ni clave de API.</p>
 </div></section>
-
-
 
 <section id="precisa"><div class="wrap">
 <p class="kicker">Antes de empezar</p>
@@ -644,7 +642,7 @@
 
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">En la práctica</p>
-<h2>Descubre qué queda de ti cuando todo el mundo lo sabe todo</h2>
+<h2>Descubre qué sigue dependiendo de ti</h2>
 <ol class="tres">
 <li><p>Abre una conversación nueva en la IA que ya usas.</p></li>
 <li><p>Pega la instrucción y responde sus preguntas una por una.</p></li>
@@ -658,26 +656,24 @@
 </div>
 <pre id="pedidoTxt">Quiero prepararme para el salto de la IA y los robots. Guíame con palabras sencillas, un paso a la vez. Espera mi respuesta antes de seguir.
 
-1. Pregúntame a qué me dedico o qué estudio, en qué ciudad, cuánto tiempo y dinero dedico al mes a estudiar y cuáles son las 10 tareas que más tiempo me ocupan cada semana.
-2. Pon cada tarea en uno de estos grupos y explica por qué en una línea:
-   A. La IA ya la hace: usa conocimientos que están en libros, manuales o internet.
+1. Pregúntame a qué me dedico o qué estudio, en qué ciudad, cuánto tiempo y dinero dedico al estudio cada mes y cuáles son las 10 tareas que más tiempo me ocupan en la semana. Si estudio, pídeme la lista de materias de mi programa de estudios. Recuérdame que no incluya nombres, documentos de identidad ni datos de clientes.
+2. Arma una tabla con cuatro columnas: tarea, grupo, por qué y qué debe revisar una persona. Los grupos son:
+   A. La IA ya lo hace: usa conocimientos que están en libros, manuales o internet.
    B. Todavía depende de mí: requiere práctica, presencia, confianza, tomar decisiones o asumir responsabilidades.
-   C. Requiere trabajo manual: dime si se repite en un lugar organizado (el robot llega antes) o si hay que improvisar (el robot llega después).
-3. Muéstrame qué contenidos de mi curso o de mis estudios puedo conseguir casi gratis y por qué cosas vale la pena pagar: práctica, laboratorio, pasantías, contactos o un diploma que exige la ley.
-4. Sugiere 3 problemas reales de personas cercanas que podría resolver con la IA como parte de mi equipo. Pregúntame cuál elijo.
-5. Arma un plan de 30 días para resolver ese problema. Dime qué entregar cada semana para que una persona real lo use y cómo saber si funcionó.
+   C. Requiere trabajo manual: dime si es una tarea repetitiva en un lugar ordenado (el robot llega antes) o si hay que improvisar (el robot llega después).
+3. Usa solo las materias que te mencioné. Muéstrame qué contenidos puedo conseguir casi gratis y por qué vale la pena pagar: práctica, laboratorio, pasantías, contactos o un título exigido por ley.
+4. Sugiere 3 problemas reales de personas de mi entorno que podría resolver con la IA como parte de mi equipo. Pregúntame cuál elijo.
+5. Arma un plan de 30 días para resolver ese problema. Incluye algo que pueda entregar cada semana para que lo use una persona real y dime cómo sabré si funcionó.
 
-Reglas: no inventes cifras ni fechas. Aclara cuando algo sea una opinión o una predicción tuya. No me digas que deje mi curso o mi trabajo. Muéstrame los pros y los contras y deja que yo decida.</pre>
+Reglas: no inventes cifras ni fechas. Dime cuándo algo es una opinión o una predicción tuya. No me digas que deje mis estudios o mi trabajo. Muéstrame las dos opciones y deja que yo decida.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>¿Solo quieres entenderlo sin instalar nada?</h3><p class="mut">Mira los <a href="#jeitos">6 gráficos</a> y calcula <a href="#conta">cuánto te cuesta tu curso</a>.</p></div>
+<div class="bloco"><h3>¿Solo quieres entenderlo sin instalar nada?</h3><p class="mut">Mira los <a href="#jeitos">6 gráficos</a> y <a href="#conta">calcula cuánto te cuesta estudiar</a>.</p></div>
 <div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">Todo se abre en el navegador, sin instalar nada. El repositorio está en <a href="https://github.com/inematds/salto-2031" target="_blank" rel="noopener">github.com/inematds/salto-2031</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los datos y los archivos están en el <a href="https://github.com/inematds/salto-2031/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/inematds/salto-2031/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">guía paso a paso</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los datos y los archivos están en el <a href="https://github.com/inematds/salto-2031/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/inematds/salto-2031/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
 </div>
 </div></div></section>
-
-
 
 <section id="video" data-gv-secao hidden><div class="wrap">
 <p class="kicker">Videos</p>
@@ -695,12 +691,12 @@ Reglas: no inventes cifras ni fechas. Aclara cuando algo sea una opinión o una 
 
 <section id="prova"><div class="wrap">
 <p class="kicker">Medido</p>
-<h2>Cifras que no puedes pasar por alto</h2>
+<h2>Las cifras que ya no puedes ignorar</h2>
 <div class="numeros">
-<div class="numero"><b>4 min → 12 h</b><span>duración de una tarea de software que la IA logra resolver en la mitad de los intentos, de marzo de 2023 a febrero de 2026 (METR).</span></div>
-<div class="numero"><b>40 → 3 años</b><span>el teléfono pasó del 10% a casi la mitad de los hogares. ChatGPT pasó de cero a casi la mitad de los adultos. Ambas cifras son de EE. UU. (Our World in Data y Pew).</span></div>
+<div class="numero"><b>4 min a 12 h</b><span>duración de las tareas de software que la IA resuelve en la mitad de los intentos, de marzo de 2023 a febrero de 2026 (METR).</span></div>
+<div class="numero"><b>40 × 3 años</b><span>en EE. UU., el teléfono pasó del 10% a casi la mitad de los hogares. ChatGPT pasó de cero a casi la mitad de los adultos (Our World in Data y Pew).</span></div>
 <div class="numero"><b>−19%</b><span>empleo juvenil en las profesiones más expuestas a la IA, en comparación con las menos expuestas, en EE. UU. (Stanford, agosto de 2026).</span></div>
-<div class="numero"><b>5×</b><span>más robots humanoides enviados en el 1.er semestre de 2026 que un año antes (IDC, citado por TechNode).</span></div>
+<div class="numero"><b>5×</b><span>robots humanoides enviados en el 1.er semestre de 2026, en comparación con el mismo período del año anterior (datos de IDC citados por TechNode).</span></div>
 </div>
 <p class="sub fonte">Verificado el 22 de diciembre de 2026. El enlace de cada fuente está junto al gráfico.</p>
 </div></section>

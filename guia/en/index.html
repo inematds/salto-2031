@@ -302,9 +302,11 @@
 #conta-form input{font:800 1.3rem Sora,sans-serif;padding:10px 14px;border-radius:10px;border:1px solid var(--dash);background:var(--bg);color:var(--txt);width:100%;min-width:0}
 .conta-saida{font:600 clamp(1.05rem,2.2vw,1.25rem)/1.5 Sora,sans-serif;margin:0 0 18px}.conta-saida.ruim{color:var(--bad)}
 .barras{display:grid;gap:14px;margin-bottom:16px}.barra{display:grid;grid-template-columns:260px 1fr 92px;gap:14px;align-items:center}.barra span{color:var(--mut);font-size:.95rem}.barra i{display:flex;flex-wrap:wrap;gap:4px}.barra u{width:18px;height:26px;border-radius:4px;background:var(--gf);text-decoration:none}.barra b{font:800 1.15rem Sora,sans-serif}
+.rc{display:none}.exemplo{margin:0 0 20px;border-left:5px solid #FACC15}.numero b{font-size:1.55rem;white-space:nowrap}
 .ver{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:18px}.ver summary{cursor:pointer;font-weight:600}.ver ul{padding-left:1.1rem;margin-top:10px;display:grid;gap:8px}
 .q-img{width:100%;height:auto;max-width:760px;aspect-ratio:3/2;object-fit:cover;border-radius:12px;margin:6px 0 16px}
 @media(max-width:640px){#conta-form{grid-template-columns:1fr}.barra{grid-template-columns:1fr auto;gap:6px 12px}.barra span{grid-column:1/-1}.conta{padding:18px}}
+@media(max-width:560px){#jeitos .tabela{min-width:0;display:block}#jeitos .tabela thead{display:none}#jeitos .tabela tbody,#jeitos .tabela tr{display:block}#jeitos .tabela tr{padding:14px;border-top:1px solid var(--line)}#jeitos .tabela th,#jeitos .tabela td{display:block;border:0;padding:3px 0}#jeitos .tabela tbody th{font:800 1.05rem Sora,sans-serif}#jeitos .rc{display:inline}#jeitos .tabela-wrap{background:none}#jeitos .tabela-wrap::before,#jeitos .tabela-wrap::after{display:none}}
 @media(prefers-reduced-motion:reduce){.scan .gr [data-at]{transition:none}}
 </style>
 </head>
@@ -383,239 +385,235 @@
 
 
 <section id="passos"><div class="wrap">
-<figure class="largo topo-sec"><img alt="The leap in 6 charts banner, covering centuries of little change, generations between shifts, AI doubling its reach, low-cost access to knowledge, who feels it first, and humanoid robots" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
+<figure class="largo topo-sec"><img alt="Banner showing the leap in 6 charts: centuries of little change, change over generations, AI capabilities doubling, cheaper access to knowledge, who feels the impact first, and humanoid robots" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
 <hr class="risco"/>
 <p class="kicker">How it works</p>
-<h2>From worry to a plan in 3 steps</h2>
+<h2>From shock to a plan in 3 steps</h2>
 <div class="passos">
 <article class="passo">
 <header><span class="n">1</span><h3>See the leap</h3></header>
 <div class="quem"><span class="tag">You</span><p>Look through the 6 charts. It takes about 5 minutes.</p></div>
-<p class="porque"><span>Why</span> Everyone hears that "things are changing fast." Few people have seen how steep the curve is.</p>
+<p class="porque"><span>Why</span> Everyone hears that “things are changing fast.” Few people have seen how steep the curve is.</p>
 </article>
 <article class="passo">
 <header><span class="n">2</span><h3>Run your numbers</h3></header>
 <div class="quem"><span class="tag">You</span><p>Enter how many years your program takes and how much it costs per month.</p></div>
-<div class="quem"><span class="tag prog">The program</span><p>It shows how much you'll invest and how many times AI's reach will double by the time you graduate.</p></div>
-<p class="porque"><span>Why</span> The leap for humanity can feel far away. Your graduation gives you a date to plan around.</p>
+<div class="quem"><span class="tag prog">The program</span><p>It shows how much you’ll spend and how many times AI capabilities could double by graduation at three different rates.</p></div>
+<p class="porque"><span>Why</span> Humanity’s leap can feel far off. Your graduation has a date.</p>
 </article>
 <article class="passo">
-<header><span class="n">3</span><h3>Make it work for you</h3></header>
-<div class="quem"><span class="tag">You</span><p>Copy the prompt and say what you do or study.</p></div>
+<header><span class="n">3</span><h3>Turn it to your advantage</h3></header>
+<div class="quem"><span class="tag">You</span><p>Copy the prompt and describe what you do or study.</p></div>
 <div class="quem"><span class="tag">The AI</span><p>It sorts your tasks into three groups and builds a 30-day plan around a real problem.</p></div>
-<p class="porque"><span>Why</span> The same AI that can erode your edge can give you the kind of team only big companies used to have.</p>
+<p class="porque"><span>Why</span> The same AI that can take away your edge can give you the kind of team only big companies used to have.</p>
 </article>
 </div>
 </div></section>
 
-
-
 <section id="jeitos"><div class="wrap">
 <p class="kicker">The 6 charts</p>
-<h2>The leap: centuries of slow change, then a sudden jump</h2>
+<h2>The leap from centuries of slow change to a sudden surge</h2>
 <div class="jeitos-l">
 
 <article class="jeito-l">
 <div class="scan" data-cena="4" data-ms="1100"><div class="ctl"><span>Two thousand years on one line</span><button data-btn="" type="button">Pause</button></div><div data-g="renda"></div></div>
 <div class="jl-txt">
-<p class="num">Chart 1 · Measured and estimated</p>
+<p class="num">Chart 1 · measured and estimated</p>
 <h3>For 1,800 years, almost nothing changed</h3>
-<p class="bom">Your great-great-grandfather lived much like his own great-great-grandfather. Your life is different.</p>
-<p>Average income per person worldwide was US$1,100 in the year 1 and US$1,500 in 1820. From 1970 to 2025, it jumped from US$8,200 to US$21,900 (<a href="https://ourworldindata.org/grapher/global-average-gdp-per-capita-over-the-long-run.png" target="_blank" rel="noopener">Our World in Data</a>, adjusted for inflation, with early figures estimated by historians).</p>
-<p>The ways we think about school, work, and retirement took shape in that slower world. Many people still plan their lives around them.</p>
-<p class="analogia"><b>Like in everyday life:</b> Picture a road that runs straight for about 1,100 miles and then shoots straight up. We were born on the wall and assume the road has always looked like this.</p>
+<p class="bom">Your great-great-grandfather lived much like his own great-great-grandfather. Your life looks very different.</p>
+<p>The line shows GDP per person. That's everything the world produces in a year, divided by the number of people in the world. It was 1,100 in the year 1 and 1,500 in 1820. From 1970 to 2025, it jumped from 8,200 to 21,900 (<a href="https://ourworldindata.org/grapher/global-average-gdp-per-capita-over-the-long-run.png" target="_blank" rel="noopener">Our World in Data</a>, in international dollars, which account for inflation and differences in prices across countries. Historians estimated the early figures).</p>
+<p>Our rules for life came from that slower world. Pick a career at 18, study for about 4 years, work for 35, then retire. That plan only works if your career outlasts you.</p>
+<p class="analogia"><b>Like in everyday life:</b> imagine a road that runs straight for 1,800 kilometers and then turns into a wall. We were born on that wall and think the road has always looked this way.</p>
 </div>
 </article>
 
 <article class="jeito-l">
 <div class="scan" data-cena="5" data-ms="900"><div class="ctl"><span>Years to go from 10% to nearly half</span><button data-btn="" type="button">Pause</button></div><div data-g="adocao"></div></div>
 <div class="jl-txt">
-<p class="num">Chart 2 · Measured in the U.S.</p>
+<p class="num">Chart 2 · measured in the U.S.</p>
 <h3>Adapting used to take a lifetime</h3>
 <p class="bom">People had 40 years to get used to the telephone. With ChatGPT, they had 3.</p>
-<p>The bars show how many years it took a new technology to reach about 44% of households after reaching about 10% (<a href="https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states.png" target="_blank" rel="noopener">Our World in Data</a>). ChatGPT was measured from zero, a tougher starting point. In just over 3 years, 44% of adults were already using it (<a href="https://www.pewresearch.org/chart/the-share-of-americans-who-say-they-use-chatgpt-has-more-than-doubled-since-2023/" target="_blank" rel="noopener">Pew, February 2026</a>).</p>
-<p>Work changed even more slowly. Over a century, farming went from 41% to 1.9% of U.S. jobs (<a href="https://ers.usda.gov/sites/default/files/_laserfiche/publications/44197/13566_eib3_1_.pdf" target="_blank" rel="noopener">USDA</a>). There was time for a farmer's son to become a factory worker and his grandson to become an accountant.</p>
-<p class="analogia"><b>Like in everyday life:</b> It used to be your child who went into a different line of work. Now it's you, maybe more than once.</p>
+<p>The bars show how many years it took a new technology to go from about 10% to about 44% of households (<a href="https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states.png" target="_blank" rel="noopener">Our World in Data</a>). ChatGPT is shown separately because it uses a different measure. It starts at zero and counts adults. In just over 3 years, 44% of adults were already using it (<a href="https://www.pewresearch.org/chart/the-share-of-americans-who-say-they-use-chatgpt-has-more-than-doubled-since-2023/" target="_blank" rel="noopener">Pew, February 2026</a>).</p>
+<p>Jobs changed even more slowly. Over a century, farming went from 41% to 1.9% of U.S. jobs (<a href="https://ers.usda.gov/sites/default/files/_laserfiche/publications/44197/13566_eib3_1_.pdf" target="_blank" rel="noopener">USDA</a>). A farmer's son had time to become a factory worker, and the farmer's grandson could become an accountant.</p>
+<p class="analogia"><b>Like in everyday life:</b> a career change used to happen in the next generation. Now you might change careers yourself, maybe more than once.</p>
 </div>
 </article>
 
 <article class="jeito-l">
-<div class="scan" data-cena="4" data-ms="1200"><div class="ctl"><span>How big a task can AI handle?</span><button data-btn="" type="button">Pause</button></div><div data-g="tarefa"></div></div>
+<div class="scan" data-cena="4" data-ms="1200"><div class="ctl"><span>Software tasks, 50% success rate</span><button data-btn="" type="button">Pause</button></div><div data-g="tarefa"></div></div>
 <div class="jl-txt">
-<p class="num">Chart 3 · Measured</p>
+<p class="num">Chart 3 · measured</p>
 <h3>From 4 minutes to 12 hours before graduation</h3>
-<p class="bom">If you started college in 2023 and are graduating now, this whole chart played out while you were in school.</p>
-<p>METR measures how big a software task AI can complete on its own by looking at how long it would take an expert. In March 2023, it was 4 minutes. By February 2026, it was 12 hours (<a href="https://metr.org/time-horizons/" target="_blank" rel="noopener">METR</a>). The latest point is above 16 hours, where the test itself becomes less precise.</p>
-<p>In November 2026, METR calculated that task size doubles every 3.6 months (<a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">report</a>).</p>
-<p class="analogia"><b>Like in everyday life:</b> Imagine an intern who could answer an email in 2023 and can now handle a day and a half of work. The intern still makes mistakes. The test measures what AI can get right half the time.</p>
+<p class="bom">If you started college in 2023 and are graduating now, you were in school through the whole chart.</p>
+<p>METR measures what software tasks AI can complete on its own. It uses the time an expert would need as the yardstick. In March 2023, it was 4 minutes. By February 2026, it was 12 hours (<a href="https://metr.org/time-horizons/" target="_blank" rel="noopener">METR</a>). The last point goes beyond 16 hours, where the test starts to lose precision.</p>
+<p>In November 2026, METR added a set of harder tasks and calculated that task length doubles every 3.6 months (<a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">report</a>).</p>
+<p class="analogia"><b>Like in everyday life:</b> imagine an intern who could answer an email in 2023 and can now handle a day and a half of work. The intern still makes mistakes. The test measures what AI can get right half the time.</p>
 </div>
 </article>
 
 <article class="jeito-l">
-<div class="scan" data-cena="3" data-ms="1300"><div class="ctl"><span>What if an answer cost R$1,000?</span><button data-btn="" type="button">Pause</button></div><div data-g="preco"></div></div>
+<div class="scan" data-cena="3" data-ms="1300"><div class="ctl"><span>If getting answers cost R$1,000</span><button data-btn="" type="button">Pause</button></div><div data-g="preco"></div></div>
 <div class="jl-txt">
-<p class="num">Chart 4 · Our calculation using the measured price drop</p>
+<p class="num">Chart 4 · our calculation using the measured drop</p>
 <h3>The cost of getting answers plummeted</h3>
-<p class="bom">Answers are getting cheaper fast. Your tuition is a different story.</p>
-<p>The cost of using AI that matches GPT-4's accuracy on PhD-level science questions fell to one-fortieth of its previous level each year (<a href="https://epoch.ai/data-insights/llm-inference-price-trends" target="_blank" rel="noopener">Epoch AI, March 2025</a>). The chart applies that drop to a R$1,000 bill. The price drop varies widely by task.</p>
-<p>When something becomes almost free, having a lot of it stops setting you apart.</p>
-<p class="analogia"><b>Like in everyday life:</b> Knowing every street in town made a cab driver more valuable. With GPS, anyone can get there.</p>
+<p class="bom">Answers are getting much cheaper. Your tuition bill is another story.</p>
+<p>On PhD-level science questions, the cost of using AI that matched GPT-4's accuracy fell to one-fortieth of its earlier price each year (<a href="https://epoch.ai/data-insights/llm-inference-price-trends" target="_blank" rel="noopener">Epoch AI, March 2025</a>). The chart applies that drop to a bill of R$1,000. The drop varies widely by task.</p>
+<p>When something becomes almost free, having a lot of it no longer gives you an edge.</p>
+<p class="analogia"><b>Like in everyday life:</b> a cab driver who knew every route in town had an edge. With GPS, anyone can find the way.</p>
 </div>
 </article>
 
 <article class="jeito-l">
-<div class="scan" data-cena="3" data-ms="1400"><div class="ctl"><span>U.S. workers ages 22 to 25</span><button data-btn="" type="button">Pause</button></div><div data-g="jovens"></div></div>
+<div class="scan" data-cena="3" data-ms="1400"><div class="ctl"><span>Adults ages 22 to 25, U.S.</span><button data-btn="" type="button">Pause</button></div><div data-g="jovens"></div></div>
 <div class="jl-txt">
-<p class="num">Chart 5 · Measured</p>
-<h3>People with only book knowledge feel it first</h3>
-<p class="bom">It's getting harder to land your first job when all you bring is theory.</p>
-<p>In the U.S., employment among young workers in jobs most exposed to AI is 19% below where it would be if it had kept pace with employment in jobs less exposed to AI. A year earlier, the gap was 15% (<a href="https://digitaleconomy.stanford.edu/news/canariesaug26/" target="_blank" rel="noopener">Stanford, August 2026</a>).</p>
-<p>Employment fell in jobs that use knowledge you can learn from books and classes. It rose for experienced workers in jobs that rely on skills you learn by doing. Stanford says the data still can't establish whether AI caused the decline and shows no overall job loss.</p>
-<p class="analogia"><b>Like in everyday life:</b> Anyone can find the cake recipe. People still call the baker who can tell by feel when the batter is ready.</p>
+<p class="num">Chart 5 · measured</p>
+<h3>Young workers with only book knowledge feel it first</h3>
+<p class="bom">It's getting harder to land a first job with classroom knowledge alone.</p>
+<p>In the U.S., employment among young adults in jobs most exposed to AI is 19% lower than it would be if it had kept pace with jobs less exposed to AI. Most of the gap comes from slower hiring, with layoffs playing a smaller role. A year earlier, the gap was 15% (<a href="https://digitaleconomy.stanford.edu/news/canariesaug26/" target="_blank" rel="noopener">Stanford, August 2026</a>).</p>
+<p>Employment fell in jobs that rely on what you learn in books and in class. It rose among experienced workers in jobs that rely on skills you can only learn by doing. Stanford says the study has yet to establish whether AI caused the drop and found no overall job losses.</p>
+<p class="analogia"><b>Like in everyday life:</b> you can find the cake recipe anywhere. People still call the baker who can tell when the batter feels right.</p>
 </div>
 </article>
 
 <article class="jeito-l">
-<div class="scan" data-cena="3" data-ms="1300"><div class="ctl"><span>Humanoid robot shipments worldwide</span><button data-btn="" type="button">Pause</button></div><div data-g="humanoides"></div></div>
+<div class="scan" data-cena="3" data-ms="1300"><div class="ctl"><span>Humanoid robots shipped worldwide</span><button data-btn="" type="button">Pause</button></div><div data-g="humanoides"></div></div>
 <div class="jl-txt">
-<p class="num">Chart 6 · Measured, with a dashed line for the forecast</p>
-<h3>First the brain, then the body</h3>
-<p class="bom">AI moved onto our screens. Humanoid robots give it hands and legs.</p>
-<p>Nearly 25,000 humanoid robots shipped in the first half of 2026, 5 times as many as a year earlier. IDC forecasts more than 750,000 in 2030 alone (<a href="https://technode.com/2026/09/29/china-accounts-for-77-9-of-global-humanoid-robot-shipments-in-h1-idc-says/" target="_blank" rel="noopener">TechNode, September 2026</a>). You can already buy a model starting at US$4,900 before shipping and taxes (<a href="https://www.unitree.com/R1" target="_blank" rel="noopener">Unitree</a>).</p>
-<p>Many of the robots shipped still need someone to operate them by remote control (<a href="https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent" target="_blank" rel="noopener">IFR</a>). There's still time to adapt.</p>
-<p class="analogia"><b>Like in everyday life:</b> Think of those old brick cell phones. Expensive, limited, and a little ridiculous. Ten years later, nobody was laughing.</p>
+<p class="num">Chart 6 · measured, our calculation*, and forecast shown as a dashed line</p>
+<h3>Now AI is getting a body</h3>
+<p class="bom">AI took over the screen. Humanoid robots give it hands and legs.</p>
+<p>Nearly 25,000 humanoid robots shipped in the first half of 2026, 5 times as many as a year earlier. IDC forecasts more than 750,000 in 2030, or about 375,000 every six months (<a href="https://technode.com/2026/09/29/china-accounts-for-77-9-of-global-humanoid-robot-shipments-in-h1-idc-says/" target="_blank" rel="noopener">TechNode, September 2026</a>). One model already starts at US$4,900 before shipping and taxes (<a href="https://www.unitree.com/R1" target="_blank" rel="noopener">Unitree</a>).</p>
+<p>Many robots that have shipped still need someone to operate them by remote control (<a href="https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent" target="_blank" rel="noopener">IFR</a>). There's still time to adapt.</p>
+<p class="analogia"><b>Like in everyday life:</b> think of the old brick phone. Expensive, limited, and a little ridiculous. Ten years later, nobody was laughing.</p>
 </div>
 </article>
 </div>
 
 <div class="conta" id="conta">
-<h3>Now it's your turn. Run the numbers for your program.</h3>
-<p>This works for college, graduate school, vocational training, or any long course. Everything you enter stays on your device.</p>
+<h3>Your leap: what could change while you study?</h3>
+<p>Use this for college, grad school, trade school, or any extended course. Everything you enter stays on your device.</p>
 <form id="conta-form">
 <label>How many years does it take? <input inputmode="decimal" max="8" min="0.5" name="anos" step="0.5" type="number" value="4"/></label>
 <label>How much does it cost per month in Brazilian reais? <input inputmode="numeric" min="0" name="mensal" step="50" type="number" value="800"/></label>
 </form>
 <p aria-live="polite" class="conta-saida" id="conta-saida"></p>
 <div class="barras">
-<div class="barra" id="b-freia"><span>If AI progress slows (task size doubles every 12 months, our assumption)</span><i aria-hidden="true"></i><b></b></div>
+<div class="barra" id="b-freia"><span>If AI slows down (doubles every 12 months, our assumption)</span><i aria-hidden="true"></i><b></b></div>
 <div class="barra" id="b-media"><span>At the average pace since 2019 (6.2 months)</span><i aria-hidden="true"></i><b></b></div>
-<div class="barra" id="b-atual"><span>At the pace measured in 2026 (3.6 months)</span><i aria-hidden="true"></i><b></b></div>
+<div class="barra" id="b-atual"><span>At the pace measured in November 2026 (3.6 months)</span><i aria-hidden="true"></i><b></b></div>
 </div>
-<p class="mut">Each square marks one doubling in task size. Four squares mean a task 16 times as big. The numbers show what would happen at each pace. The actual pace over the next few years is uncertain, and the test only covers software tasks.</p>
+<p class="mut">Each square represents one doubling. Four squares mean 16 times as much. This calculator shows what happens at each pace. It <strong>can't tell you how much of your job AI will do</strong> because the test only covers software tasks. The last two rates come from different versions of the METR test.</p>
 </div>
 
 <div class="tabela-wrap">
 <table class="tabela">
 <thead><tr><th>INEMA's take</th><th>What machines can already do</th><th>Where people still matter</th><th>Your opportunity</th></tr></thead>
 <tbody>
-<tr><th>Knowledge work</th><td>research, summarize, calculate, write a first draft</td><td>take responsibility for the outcome, know the customer, make judgment calls</td><td>do on your own what used to take a team</td></tr>
-<tr><th>Routine office work</th><td>type, check, fill out forms, answer routine questions</td><td>handle unusual cases, talk to someone who's upset</td><td>set up and monitor automation</td></tr>
-<tr><th>Routine physical work</th><td>handle identical boxes and parts in an organized space (in testing)</td><td>work in messy spaces, handle soft objects, improvise</td><td>learn to operate and fix robots before others do</td></tr>
-<tr><th>Skilled trades and care</th><td>prepare estimates, schedule appointments, answer technical questions</td><td>work with your hands, show up in person, earn trust</td><td>use AI to serve more people and give them better service</td></tr>
+<tr><th>Knowledge work</th><td><b class="rc">What machines can do: </b>research, summarize, calculate, write a first draft</td><td><b class="rc">Where people still matter: </b>take responsibility for the result, know the client, make judgment calls</td><td><b class="rc">Your opportunity: </b>do work on your own that used to take a team</td></tr>
+<tr><th>Routine office work</th><td><b class="rc">What machines can do: </b>type, check entries, fill out forms, answer routine questions</td><td><b class="rc">Where people still matter: </b>handle exceptions, talk to someone who's upset</td><td><b class="rc">Your opportunity: </b>set up and oversee the automation</td></tr>
+<tr><th>Routine physical work</th><td><b class="rc">What machines can do: </b>handle identical boxes and parts in a tidy space (still being tested)</td><td><b class="rc">Where people still matter: </b>work in messy spaces, handle soft objects, improvise</td><td><b class="rc">Your opportunity: </b>learn to operate and fix robots before others do</td></tr>
+<tr><th>Skilled trades and care</th><td><b class="rc">What machines can do: </b>prepare estimates, schedule appointments, answer technical questions</td><td><b class="rc">Where people still matter: </b>do hands-on work, show up in person, build trust</td><td><b class="rc">Your opportunity: </b>use AI to help more people and give them better service</td></tr>
 </tbody>
 </table>
 </div>
 <details class="ver"><summary>The numbers behind each chart</summary>
 <ul>
-<li><b>1. Income per person:</b> year 1, US$1,100 · 1500, US$1,300 · 1820, US$1,500 · 1900, US$3,100 · 1970, US$8,200 · 2000, US$12,800 · 2025, US$21,900.</li>
-<li><b>2. Years to go from 10% to nearly half of households:</b> telephone 40 · electricity 16 · computer 14 · internet 8 · cell phone 7 · radio 5 · social media 4 · ChatGPT 3.2, measured from zero.</li>
-<li><b>3. Tasks AI can complete:</b> March 2023, 4 min · June 2024, 11 min · February 2025, 1 hr · August 2025, 3 hr 23 min · December 2025, 5 hr 52 min · February 2026, 12 hr · April 2026, 17 hr 25 min, beyond the reliable range.</li>
-<li><b>4. Price:</b> R$1,000 · R$25 · R$0.63, with prices falling by a factor of 40 per year.</li>
-<li><b>5. Young workers in jobs most exposed to AI:</b> 15% below in July 2025 · 19% below in June 2026.</li>
-<li><b>6. Humanoid robots:</b> about 4,700 in the first half of 2025 (our calculation based on the 432.1% increase) · nearly 25,000 in the first half of 2026 · more than 750,000 forecast for 2030.</li>
+<li><b>1. GDP per person in 2021 international dollars:</b> year 1, 1,100 · 1500, 1,300 · 1820, 1,500 · 1900, 3,100 · 1970, 8,200 · 2000, 12,800 · 2025, 21,900.</li>
+<li><b>2. Years to go from 10% to nearly half of households:</b> telephone 40 · electricity 16 · computer 14 · internet 8 · cell phone 7 · radio 5 · social media 4 · ChatGPT 3.2, starting from zero.</li>
+<li><b>3. Length of task AI can complete:</b> March 2023, 4 min · June 2024, 11 min · February 2025, 1 hr · August 2025, 3 hr 23 min · December 2025, 5 hr 52 min · February 2026, 12 hr · April 2026, 17 hr 25 min, outside the test's reliable range.</li>
+<li><b>4. Cost:</b> R$1,000 · R$25 · R$0.63, dropping to one-fortieth of the previous year's cost each year.</li>
+<li><b>5. Young adults in jobs most exposed to AI:</b> 15% below in July 2025 · 19% below in June 2026.</li>
+<li><b>6. Humanoid robots:</b> about 4,700 in the first half of 2025 (our calculation based on a 432.1% increase) · nearly 25,000 in the first half of 2026 · more than 750,000 forecast for 2030, or 375,000 every six months on average.</li>
 </ul>
 </details>
 </div></section>
 
 <section id="importantes"><div class="wrap">
 <p class="kicker">Important questions</p>
-<h2>Three questions that linger after the initial shock</h2>
+<h2>Three questions after the initial shock</h2>
 <div class="questao">
 <h3 class="q-tit"><span>1</span>Is studying still worth it?</h3>
-<p class="sub">Yes. Studying just to memorize facts is becoming less useful. In Brazil, people with a college degree still earn, on average, 2.5 times as much as those who stopped after high school (<a href="https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/censo-da-educacao-superior/brasil-tem-recorde-de-estudantes-na-graduacao" target="_blank" rel="noopener">MEC and Inep, November 2026</a>). That figure reflects the experience of people who studied before these changes. It offers no guarantee for those graduating in 2031.</p>
+<p class="sub">Yes. Studying just to memorize information is becoming less valuable. In Brazil, people with a college degree still earn, on average, 2.5 times as much as people with only a high school diploma (<a href="https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/censo-da-educacao-superior/brasil-tem-recorde-de-estudantes-na-graduacao" target="_blank" rel="noopener">MEC and Inep, November 2026</a>). Those numbers reflect what earlier graduates earned. People graduating in 2031 could face a different job market.</p>
 <img alt="A diploma on a table with a wave of light rising behind it" class="q-img" height="507" loading="lazy" src="../assets/q-estudar.jpg" width="760"/>
 <div class="duas">
 <div class="bloco">
 <h3>Studying the old way</h3>
 <ul class="lista">
-<li><div><strong>Learn everything before putting it into practice.</strong><span>By the time you start using the tool, it has already changed.</span></div></li>
-<li><div><strong>Pay a lot for course materials.</strong><span>Those materials are now almost free.</span></div></li>
-<li><div><strong>Choose a career with a reputation for stability.</strong><span>That reputation comes from a job market that's already changing.</span></div></li>
+<li><div><strong>Learn everything before putting it into practice.</strong><span>By the time you start using the tools, they’ve already changed.</span></div></li>
+<li><div><strong>Pay a lot for course material.</strong><span>That material is now almost free.</span></div></li>
+<li><div><strong>Pick a career with a reputation for job security.</strong><span>That reputation comes from a job market that’s changing.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
-<h3>Studying for the changes ahead</h3>
+<h3>Studying for what’s ahead</h3>
 <ul class="lista sim">
-<li><div><strong>Get hands-on in the first month.</strong><span>The AI can teach you as soon as you run into a problem.</span></div></li>
-<li><div><strong>Pay for what the AI can't provide.</strong><span>Lab time, internships, mentors, professional contacts, and any credentials required by law.</span></div></li>
-<li><div><strong>Practice with a hundred cases instead of ten.</strong><span>The AI creates cases, plays the client, and shows you where you went wrong that same day.</span></div></li>
+<li><div><strong>Get hands-on experience in your first month.</strong><span>The AI teaches you as problems come up.</span></div></li>
+<li><div><strong>Pay for what the AI can’t provide.</strong><span>Lab access, internships, mentors, professional contacts, and the license the law requires.</span></div></li>
+<li><div><strong>Practice with a hundred cases instead of ten.</strong><span>The AI creates practice cases, plays the client, and points out your mistakes that same day.</span></div></li>
 </ul>
 </div>
 </div>
-<p class="analogia"><b>Like in everyday life:</b> learning to swim takes time in the pool. Now the reading fits in your pocket, leaving you more time to practice.</p>
+<p class="analogia"><b>Like in everyday life:</b> you learn to swim by getting in the water. Now you can do the reading on your phone and spend more time in the pool.</p>
 </div>
 <div class="questao">
 <h3 class="q-tit"><span>2</span>Are people who do routine work safe from robots?</h3>
-<p class="sub">For now, we still rely on them. We need people to clean, carry things, assemble products, cook, and make deliveries. No robot on the market can do all of that on its own. That buys workers some time. Bill Gates expects robots to compete with workers for some construction and hospitality tasks by the end of this decade (<a href="https://rcpmag.com/articles/2026/08/28/bill-gates-take-on-jobs-and-ai.aspx" target="_blank" rel="noopener">RCP, August 2026</a>).</p>
+<p class="sub">For now, we still need them. We need people to clean, carry things, put things together, cook, and make deliveries. No robot on the market can do all of that on its own. That gives workers time to prepare. Bill Gates expects robots to compete for some construction and hospitality tasks by the end of this decade (<a href="https://rcpmag.com/articles/2026/08/28/bill-gates-take-on-jobs-and-ai.aspx" target="_blank" rel="noopener">RCP, August 2026</a>).</p>
 <img alt="A worker and a humanoid robot holding the same box in a warehouse" class="q-img" height="507" loading="lazy" src="../assets/q-rotina.jpg" width="760"/>
 <div class="duas">
 <div class="bloco">
-<h3>What robots will do first</h3>
-<p>Repetitive tasks in controlled settings, handling similar objects each time. Think boxes in a warehouse or parts in a factory. That's what's being tested today. See how individual robots are doing in <a href="https://inematds.github.io/humanoides-sem-propaganda/guia/" target="_blank" rel="noopener">Humanoides sem Propaganda</a>.</p>
+<h3>What comes first</h3>
+<p>Robots are already being tested on repetitive tasks in organized spaces, where they handle similar items each time. Think boxes in a warehouse or parts in a factory. See how each robot compares in <a href="https://inematds.github.io/humanoides-sem-propaganda/guia/" target="_blank" rel="noopener">Humanoides sem Propaganda</a>.</p>
 </div>
 <div class="bloco">
 <h3>How to use the time you have</h3>
-<p>The people who know the job inside out are best placed to train, monitor, and fix the robots as they arrive. Start with the AI on your phone. Have it draft an estimate, organize your schedule, translate a manual, or look at a photo of something broken.</p>
+<p>People who know the job firsthand are best placed to train, supervise, and fix the robots that are coming. Start with the AI on your phone. Use it to put together a quote, organize your schedule, translate a manual, or look at a photo of something that’s broken.</p>
 </div>
 </div>
-<p class="analogia"><b>Like in everyday life:</b> when forklifts arrived, people who knew the warehouse and learned to drive a forklift became operators.</p>
+<p class="analogia"><b>Like in everyday life:</b> when forklifts arrived, workers who knew the warehouse and learned to drive them became forklift operators.</p>
 </div>
 <div class="questao">
-<h3 class="q-tit"><span>3</span>Where's the opportunity?</h3>
-<p class="sub">It comes from the same change that shook things up. When everyone has access to the same knowledge, the people who pick a real problem and solve it become more valuable. It's never been cheaper to try.</p>
-<img alt="A woman in a workshop looking at a prototype she built on her own" class="q-img" height="507" loading="lazy" src="../assets/q-oportunidade.jpg" width="760"/>
+<h3 class="q-tit"><span>3</span>Where’s the opportunity?</h3>
+<p class="sub">It comes from the same change that caught people off guard. When everyone has access to the same knowledge, the people who choose a real problem and solve it stand out. And it’s never been cheaper to try.</p>
+<img alt="A woman standing in front of a prototype she built on her own in a workshop" class="q-img" height="507" loading="lazy" src="../assets/q-oportunidade.jpg" width="760"/>
 <div class="duas">
 <div class="bloco">
 <h3>What one person can do now</h3>
 <ul class="lista sim">
-<li><div><strong>Build a program without knowing how to code.</strong><span>You describe what you need, the AI writes the code, and you test it with the customer.</span></div></li>
-<li><div><strong>Get expert help on demand.</strong><span>Whether it's a contract, taxes, a project, or a translation, the AI can give you a first draft right away. A professional checks anything that's high stakes.</span></div></li>
+<li><div><strong>Build a program without knowing how to code.</strong><span>You describe what it should do, the AI writes the code, and you test it with the client.</span></div></li>
+<li><div><strong>Get help on demand.</strong><span>The AI can draft a contract, help with taxes, outline a project, or translate something right away. Have a professional check anything important.</span></div></li>
 <li><div><strong>Test one idea a week.</strong><span>Each test used to take a team, months of work, and money.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
 <h3>What matters more now</h3>
 <ul class="lista sim">
-<li><div><strong>Know which problem is worth solving.</strong><span>People who deal with the problem firsthand see things the AI misses.</span></div></li>
-<li><div><strong>Stand behind the work.</strong><span>Someone has to take responsibility for what the AI produces.</span></div></li>
-<li><div><strong>Earn people's trust.</strong><span>You can't download that.</span></div></li>
+<li><div><strong>Know which problem is worth solving.</strong><span>People who deal with the problem every day see things the AI misses.</span></div></li>
+<li><div><strong>Stand behind the work.</strong><span>Someone has to take responsibility for what the AI does.</span></div></li>
+<li><div><strong>Earn people’s trust.</strong><span>You can’t download trust.</span></div></li>
 </ul>
 </div>
 </div>
-<p class="analogia"><b>Like in everyday life:</b> once everyone had a camera on their phone, photos were everywhere. People with something to show could reach the whole world.</p>
+<div class="bloco exemplo"><h3>How it works at an accounting firm</h3>
+<p>The AI reads the bank statement and matches transactions to the books. It flags an invoice that doesn’t match. It drafts an email to the client. You still decide whether the difference is a simple mistake or a serious issue. You call the worried client and sign off on the work. With the hours you save, you can warn the bakery before the end of the month that it’s running short on cash. That kind of service used to be reserved for large clients.</p></div>
+<p class="analogia"><b>Like in everyday life:</b> once everyone had a camera on their phone, photos became commonplace. People with something to show could reach the whole world.</p>
 </div>
 </div></section>
 
-
-
 <section id="custos"><div class="wrap">
-<p class="kicker">What counts toward your AI usage limit</p>
-<h2>What uses AI, what runs locally, and what uses an API</h2>
-<p class="sub">The charts and calculations are free. You only use AI if you paste the prompt into your AI tool, using the plan you already have.</p>
+<p class="kicker">What uses AI</p>
+<h2>What uses AI, what runs in your browser, and where APIs fit in</h2>
+<p class="sub">The charts and calculations cost nothing. You only use AI if you paste the prompt into your own AI tool under the plan you already have.</p>
 <div class="tres-c">
-<div class="bloco"><h3>🧠 AI on your plan</h3><p class="mut">Your AI tool reads the prompt, asks questions, and builds the plan. This counts toward your usage limit, even on a free plan.</p></div>
-<div class="bloco"><h3>⚙️ Program on your device</h3><p class="mut">The program draws the charts and runs the calculations in your browser.</p></div>
-<div class="bloco"><h3>🔌 Service API</h3><p class="mut">None. Anything you type here stays in your browser.</p></div>
+<div class="bloco"><h3>🧠 AI on your plan</h3><p class="mut">Your AI reads the prompt, asks questions, and puts together a plan. This counts toward your plan’s usage limit, even on a free plan.</p></div>
+<div class="bloco"><h3>⚙️ Program on your device</h3><p class="mut">The program draws the charts and does the math in your browser.</p></div>
+<div class="bloco"><h3>🔌 Service API</h3><p class="mut">An API lets programs talk to each other. Some services charge for access. This kit uses no API, so nothing you type is sent anywhere.</p></div>
 </div>
 <table class="tabela">
 <tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
-<tr><td>Draw the charts and run the calculations</td><td>⚙️ The program</td><td>Nothing</td><td>No model needed</td></tr>
-<tr><td>Sort your tasks and build the plan</td><td>🧠 Your AI tool</td><td>Your plan’s usage allowance</td><td>In your AI tool. The kit doesn’t choose a model.</td></tr>
+<tr><td>Draw the charts and do the math</td><td>⚙️ The program</td><td>Nothing</td><td>No model needed</td></tr>
+<tr><td>Sort your tasks and put together a plan</td><td>🧠 The AI you open</td><td>Your plan’s usage allowance</td><td>In your AI tool. The kit doesn’t choose a model.</td></tr>
 </table>
-<p class="sub">The kit has no variable for selecting a model and no API key.</p>
+<p class="sub">The kit has no model setting or API key.</p>
 </div></section>
-
-
 
 <section id="precisa"><div class="wrap">
 <p class="kicker">Before you start</p>
@@ -644,40 +642,38 @@
 
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">In practice</p>
-<h2>Find out what you bring to the table when everyone knows everything</h2>
+<h2>Find out what still depends on you</h2>
 <ol class="tres">
-<li><p>Start a new chat in the AI tool you already use.</p></li>
-<li><p>Paste the prompt and answer the AI’s questions one at a time.</p></li>
-<li><p>Save the table of your tasks and start week 1 of the plan.</p></li>
+<li><p>Start a new chat with the AI you already use.</p></li>
+<li><p>Paste the prompt and answer the AI's questions one at a time.</p></li>
+<li><p>Save your task table and start week 1 of the plan.</p></li>
 </ol>
 <div class="pedido">
 <div class="pedido-barra">
-<p>The prompt is for the AI. Just copy it.</p>
+<p>This prompt is for the AI. Just copy it.</p>
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">I want to prepare for the big changes AI and robots will bring. Walk me through this in plain language, one step at a time. Wait for my answer before moving on.
+<pre id="pedidoTxt">I want to get ready for major advances in AI and robotics. Walk me through this one step at a time in plain language. Wait for my answer before moving on.
 
-1. Ask what I do for work or study, what city I’m in, how much time and money I spend on learning each month, and which 10 tasks take up most of my week.
-2. Sort each task into one of these groups and explain why in one line:
-   A. AI can already do it. It uses knowledge found in books, manuals, or online.
-   B. It still depends on me. It takes hands-on experience, being there in person, trust, judgment, or responsibility.
-   C. It takes physical work. Say whether it’s repetitive work in a predictable setting, where robots can step in sooner, or work that requires improvising, where they’ll step in later.
-3. Show me which parts of my course or studies I can learn for almost nothing and which are worth paying for, such as hands-on practice, lab work, internships, professional contacts, or a degree required by law.
-4. Suggest 3 real problems people near me face that I could solve with AI as my team. Ask me which one I want to tackle.
-5. Build a 30-day plan for that problem. Each week, give me something to make that a real person can use, and tell me how to check whether it worked.
+1. Ask what I do for work or what I study, what city I'm in, how much time and money I spend on learning each month, and which 10 tasks take up most of my week. If I'm in school, ask me to list my classes. Remind me to leave out names, ID numbers, and client information.
+2. Make a table with four columns: Task, Group, Why, and What a person needs to check. Use these groups:
+   A. The AI can already do it: It uses information found in books, manuals, or online.
+   B. It still depends on me: It takes hands-on experience, being there in person, trust, judgment, or accountability.
+   C. It takes hands-on work: Say whether the task is repetitive and done in a predictable setting (robots can take it on sooner) or calls for improvising (robots will take longer to handle it).
+3. Use only the classes I listed. Show me what I can learn for almost nothing and what's worth paying for: hands-on practice, lab work, internships, professional connections, or a degree required by law.
+4. Suggest 3 real problems people near me face that I could solve with the AI as my team. Ask me which one I want to tackle.
+5. Build a 30-day plan around that problem. Give me something a real person can use each week and a way to tell if it worked.
 
-Rules. Use only numbers and dates you can verify. Say when you’re giving an opinion or making a prediction. If we discuss leaving school or quitting my job, show me both sides and let me decide.</pre>
+Rules: Don't make up numbers or dates. Tell me when something is your opinion or a prediction. Show me both sides of leaving school or quitting my job, and let me decide.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Want to explore without installing anything?</h3><p class="mut">See the <a href="#jeitos">6 charts</a> and use the <a href="#conta">calculator for your course</a>.</p></div>
-<div class="bloco"><h3>Where can I download it?</h3><p class="mut">Everything runs in your browser. Find the repository at <a href="https://github.com/inematds/salto-2031" target="_blank" rel="noopener">github.com/inematds/salto-2031</a>.</p></div>
+<div class="bloco"><h3>Just want to see how it works?</h3><p class="mut">Explore the <a href="#jeitos">6 charts</a> and <a href="#conta">calculate the cost of your program</a>.</p></div>
+<div class="bloco"><h3>Where can I download it?</h3><p class="mut">Everything runs in your browser, with no installation needed. Find the repository at <a href="https://github.com/inematds/salto-2031" target="_blank" rel="noopener">github.com/inematds/salto-2031</a>.</p></div>
 <div class="bloco"><h3>Are you technical?</h3><p class="mut">Find the data and files in the <a href="https://github.com/inematds/salto-2031/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/salto-2031/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
-
-
 
 <section id="video" data-gv-secao hidden><div class="wrap">
 <p class="kicker">Videos</p>
@@ -697,10 +693,10 @@ Rules. Use only numbers and dates you can verify. Say when you’re giving an op
 <p class="kicker">Measured</p>
 <h2>Numbers you can’t ignore</h2>
 <div class="numeros">
-<div class="numero"><b>4 min → 12 h</b><span>How long a software task can take for the AI to solve it half the time, from March 2023 to February 2026 (METR).</span></div>
-<div class="numero"><b>40 → 3 years</b><span>In the US, telephone use rose from 10% to nearly half of households. ChatGPT use went from zero to nearly half of adults (Our World in Data and Pew).</span></div>
-<div class="numero"><b>−19%</b><span>Employment among young people in US occupations most exposed to AI, compared with those least exposed (Stanford, August 2026).</span></div>
-<div class="numero"><b>5×</b><span>As many humanoid robots shipped in the 1st half of 2026 as in the same period a year earlier (IDC, as reported by TechNode).</span></div>
+<div class="numero"><b>4 min to 12 hr</b><span>how long a software task takes a person when AI can complete it in half its attempts, from March 2023 to February 2026 (METR).</span></div>
+<div class="numero"><b>40 vs. 3 years</b><span>in the US, phone ownership rose from 10% to nearly half of households. ChatGPT use went from zero to nearly half of adults (Our World in Data and Pew).</span></div>
+<div class="numero"><b>−19%</b><span>employment among young people in US jobs most exposed to AI compared with jobs least exposed to AI (Stanford, August 2026).</span></div>
+<div class="numero"><b>5×</b><span>as many humanoid robots shipped in the first half of 2026 as in the same period a year earlier (IDC, via TechNode).</span></div>
 </div>
 <p class="sub fonte">Verified on December 22, 2026. Each source is linked next to its chart.</p>
 </div></section>

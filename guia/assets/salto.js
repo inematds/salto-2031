@@ -6,7 +6,7 @@
   var DADOS = {
     conferido_em: '2026-12-22',
     renda: {
-      medida: 'renda média por pessoa no mundo, por ano, em dólares internacionais de 2021',
+      medida: 'PIB por pessoa no mundo, por ano, em dólares internacionais de 2021 (descontam a inflação e a diferença de preços entre países)',
       fonte: 'https://ourworldindata.org/grapher/global-average-gdp-per-capita-over-the-long-run',
       pontos: [[1, 1100], [1000, 1100], [1500, 1300], [1600, 1400], [1700, 1400], [1820, 1500], [1850, 1800], [1870, 2100], [1900, 3100],
         [1920, 3400], [1940, 4700], [1950, 4600], [1960, 6000], [1970, 8200], [1980, 9900], [1990, 11275], [2000, 12781], [2010, 16051], [2020, 18812], [2025, 21914]]
@@ -40,7 +40,7 @@
       fonte: 'https://technode.com/2026/09/29/china-accounts-for-77-9-of-global-humanoid-robot-shipments-in-h1-idc-says/',
       sem1_2026: 25000, alta_pct: 432.1, previsao_2030: 750000
     },
-    ritmos: { freia: 12, media: 6.2, atual: 3.6 }
+    ritmos: { nota: 'meses para dobrar; freia = hipótese nossa; media = METR, teste TH1.1, desde 2019 (187,8 dias); atual = METR, novembro de 2026, testes TH1.1 e TH2 juntos', freia: 12, media: 6.2, atual: 3.6 }
   };
 
   /* ---------- contas (testadas em tests/salto.test.js) ---------- */
@@ -54,58 +54,58 @@
 
   var ROTULOS = {
     pt: {
-      loc: 'pt-BR',
-      ano1: 'ano 1', hoje: '2025', renda1: 'US$ 1.100', renda1970: '1970: US$ 8.200', renda2025: 'US$ 21.900', plano: '1.800 anos quase sem sair do lugar', eixoRenda: 'renda por pessoa, por ano',
+      loc: 'pt-BR', contaNossa: '* conta nossa, pela alta de 432%', u375: '375.000', doZero: 'do zero, adultos',
+      ano1: 'ano 1', hoje: '2025', renda1: '1.100', renda1970: '1970: 8.200', renda2025: '21.900', plano: '1.800 anos quase sem sair do lugar', eixoRenda: 'PIB por pessoa, em dólares internacionais',
       a_telefone: 'Telefone', a_eletricidade: 'Eletricidade', a_computador: 'Computador', a_internet: 'Internet', a_celular: 'Celular', a_radio: 'Rádio', a_redes: 'Redes sociais', a_chatgpt: 'ChatGPT', anos: 'anos',
       min4: '4 minutos', h1: '1 hora', h12: '12 horas', h17: 'mais de 16 horas', curso: 'os 4 anos de uma faculdade', entrou: 'entrou', forma: 'se forma',
-      hoje0: 'hoje', em1: 'em 1 ano', em2: 'em 2 anos', c60: '63 centavos', r1000: 'R$ 1.000', r25: 'R$ 25',
-      vagas: '100 empregos de jovens esperados', falta15: 'faltavam 15 em julho de 2025', falta19: 'faltam 19 em junho de 2026',
-      s25: '1º semestre de 2025', s26: '1º semestre de 2026', p30: '2030, ano inteiro', previsao: 'previsão', u47: '4.700', u25: '25.000', u750: '750.000',
-      alt_renda: 'Linha da renda média por pessoa no mundo: 1.100 dólares no ano 1, 1.500 em 1820, 8.200 em 1970 e 21.900 em 2025',
-      alt_adocao: 'Barras com os anos que cada tecnologia levou para chegar a quase metade: telefone 40, eletricidade 16, computador 14, internet 8, celular 7, rádio 5, redes sociais 4 e ChatGPT 3,2',
+      hoje0: 'preço inicial', em1: '1 ano depois', em2: '2 anos depois', c60: '63 centavos', r1000: 'R$ 1.000', r25: 'R$ 25',
+      vagas: '100 empregos, no ritmo das outras profissões', falta15: '15 a menos em julho de 2025', falta19: '19 a menos em junho de 2026',
+      s25: '1º semestre de 2025', s26: '1º semestre de 2026', p30: '2030, média por semestre', previsao: 'previsão', u47: '4.700*', u25: '25.000',
+      alt_renda: 'Linha do PIB por pessoa no mundo, em dólares internacionais: 1.100 no ano 1, 1.500 em 1820, 8.200 em 1970 e 21.900 em 2025',
+      alt_adocao: 'Barras com os anos para ir de 10% a quase metade das casas: telefone 40, eletricidade 16, computador 14, internet 8, celular 7, rádio 5, redes sociais 4. Separado, o ChatGPT: 3,2 anos, do zero a quase metade dos adultos',
       alt_tarefa: 'Curva do tamanho da tarefa que a IA faz sozinha: 4 minutos em março de 2023, 1 hora em fevereiro de 2025, 12 horas em fevereiro de 2026 e mais de 16 horas em abril de 2026',
-      alt_preco: 'Três colunas: 1.000 reais hoje, 25 reais em um ano e 63 centavos em dois anos',
-      alt_jovens: 'Cem quadrados que representam empregos de jovens; 15 se apagam em julho de 2025 e 19 em junho de 2026',
-      alt_humanoides: 'Três colunas: 4.700 humanoides no 1º semestre de 2025, 25 mil no 1º semestre de 2026 e previsão de 750 mil em 2030',
+      alt_preco: 'Três colunas: preço inicial de 1.000 reais, 25 reais 1 ano depois e 63 centavos 2 anos depois',
+      alt_jovens: 'Cem quadrados que representam os empregos de jovens se seguissem as profissões menos expostas; 15 se apagam em julho de 2025 e 19 em junho de 2026',
+      alt_humanoides: 'Três colunas por semestre: 4.700 humanoides no 1º de 2025, por conta nossa, 25 mil no 1º de 2026 e previsão média de 375 mil em 2030',
       r_curso: 'Seu curso: {anos} e {custo}.', r_curso0: 'Seu curso: {anos}.', umAno: '1 ano', nAnos: '{n} anos',
-      r_frase: 'Até a sua formatura, a tarefa que a IA faz sozinha dobra de tamanho {f} se ela frear, {m} na média desde 2019 e {a} no ritmo medido em 2026.',
+      r_frase: 'Até a sua formatura, a tarefa de software que a IA acerta em metade das tentativas dobra de tamanho {f} se ela frear, {m} na média desde 2019 e {a} no ritmo do teste de 2026.',
       vezes: 'vezes', vez: 'vez', erro: 'Escreva de meio ano a 8 anos, e uma mensalidade de zero para cima.'
     }
   };
   ROTULOS.en = {
-loc: 'en-US',
-      ano1: 'year 1', hoje: '2025', renda1: 'US$1,100', renda1970: '1970: US$8,200', renda2025: 'US$21,900', plano: '1,800 years of little change', eixoRenda: 'annual income per person',
+loc: 'en-US', contaNossa: '* our estimate, based on 432% growth', u375: '375,000', doZero: 'from zero, adults',
+      ano1: 'year 1', hoje: '2025', renda1: '1,100', renda1970: '1970: 8,200', renda2025: '21,900', plano: '1,800 years of little change', eixoRenda: 'GDP per person, in international dollars',
       a_telefone: 'Telephone', a_eletricidade: 'Electricity', a_computador: 'Computer', a_internet: 'Internet', a_celular: 'Cell phone', a_radio: 'Radio', a_redes: 'Social media', a_chatgpt: 'ChatGPT', anos: 'years',
       min4: '4 minutes', h1: '1 hour', h12: '12 hours', h17: 'over 16 hours', curso: '4 years of college', entrou: 'started', forma: 'graduates',
-      hoje0: 'today', em1: 'in 1 year', em2: 'in 2 years', c60: '63 cents', r1000: 'R$1,000', r25: 'R$25',
-      vagas: '100 expected youth jobs', falta15: '15 missing in July 2025', falta19: '19 missing in June 2026',
-      s25: 'First half of 2025', s26: 'First half of 2026', p30: '2030, full year', previsao: 'forecast', u47: '4,700', u25: '25,000', u750: '750,000',
-      alt_renda: 'Line chart of average income per person worldwide: US$1,100 in year 1, US$1,500 in 1820, US$8,200 in 1970, and US$21,900 in 2025',
-      alt_adocao: 'Bars show how many years each technology took to reach nearly half: telephone 40, electricity 16, computer 14, internet 8, cell phone 7, radio 5, social media 4, and ChatGPT 3.2',
+      hoje0: 'starting price', em1: '1 year later', em2: '2 years later', c60: '63 cents', r1000: 'R$1,000', r25: 'R$25',
+      vagas: '100 jobs, at the pace of other occupations', falta15: '15 fewer in July 2025', falta19: '19 fewer in June 2026',
+      s25: 'First half of 2025', s26: 'First half of 2026', p30: '2030, average per half', previsao: 'forecast', u47: '4,700*', u25: '25,000',
+      alt_renda: 'Line chart of global GDP per person in international dollars: 1,100 in year 1, 1,500 in 1820, 8,200 in 1970, and 21,900 in 2025',
+      alt_adocao: 'Bars show years to go from 10% to nearly half of households: telephone 40, electricity 16, computer 14, internet 8, cell phone 7, radio 5, social media 4. Separately, ChatGPT went from zero to nearly half of adults in 3.2 years',
       alt_tarefa: 'Curve showing the length of tasks AI can do on its own: 4 minutes in March 2023, 1 hour in February 2025, 12 hours in February 2026, and over 16 hours in April 2026',
-      alt_preco: 'Three columns: R$1,000 today, R$25 in one year, and 63 cents in two years',
-      alt_jovens: 'One hundred squares represent jobs for young people. In July 2025, 15 go dark. In June 2026, 19 go dark.',
-      alt_humanoides: 'Three columns: 4,700 humanoid robots in the first half of 2025, 25,000 in the first half of 2026, and a forecast of 750,000 for 2030',
-      r_curso: 'Your program: {anos} and {custo}.', r_curso0: 'Your program: {anos}.', umAno: '1 year', nAnos: '{n} years',
-      r_frase: 'By the time you graduate, the length of tasks AI can do on its own will double {f} if progress slows, {m} at the average pace since 2019, and {a} at the pace measured in 2026.',
+      alt_preco: 'Three columns: starting price of 1,000 reais, 25 reais 1 year later, and 63 centavos 2 years later',
+      alt_jovens: '100 squares represent jobs for young workers if they followed the trend in less exposed occupations. 15 fade out in July 2025 and 19 in June 2026',
+      alt_humanoides: 'Three columns with half-year figures: 4,700 humanoid robots in the first half of 2025 by our estimate, 25,000 in the first half of 2026, and a projected average of 375,000 per half in 2030',
+      r_curso: 'Your course: {anos} and {custo}.', r_curso0: 'Your program: {anos}.', umAno: '1 year', nAnos: '{n} years',
+      r_frase: 'By the time you graduate, the size of the software task AI completes half the time doubles {f} if progress slows, {m} at the average pace since 2019, and {a} at the pace of the 2026 test.',
       vezes: 'times', vez: 'time', erro: 'Enter a duration from half a year to 8 years and a monthly tuition of zero or more.'
   };
   ROTULOS.es = {
-loc: 'es-AR',
-      ano1: 'año 1', hoje: '2025', renda1: 'US$ 1.100', renda1970: '1970: US$ 8.200', renda2025: 'US$ 21.900', plano: '1.800 años casi sin avanzar', eixoRenda: 'ingreso por persona al año',
+loc: 'es-AR', contaNossa: '* cálculo propio, con un alza del 432%', u375: '375.000', doZero: 'desde cero, adultos',
+      ano1: 'año 1', hoje: '2025', renda1: '1.100', renda1970: '1970: 8.200', renda2025: '21.900', plano: '1.800 años casi sin avanzar', eixoRenda: 'PIB por persona, en dólares internacionales',
       a_telefone: 'Teléfono', a_eletricidade: 'Electricidad', a_computador: 'Computadora', a_internet: 'Internet', a_celular: 'Celular', a_radio: 'Radio', a_redes: 'Redes sociales', a_chatgpt: 'ChatGPT', anos: 'años',
       min4: '4 minutos', h1: '1 hora', h12: '12 horas', h17: 'más de 16 horas', curso: 'los 4 años de una carrera', entrou: 'entraste', forma: 'te gradúas',
-      hoje0: 'hoy', em1: 'en 1 año', em2: 'en 2 años', c60: '63 centavos', r1000: 'R$ 1.000', r25: 'R$ 25',
-      vagas: '100 empleos previstos para jóvenes', falta15: 'faltaban 15 en julio de 2025', falta19: 'faltan 19 en junio de 2026',
-      s25: '1.er semestre de 2025', s26: '1.er semestre de 2026', p30: '2030, año completo', previsao: 'previsión', u47: '4.700', u25: '25.000', u750: '750.000',
-      alt_renda: 'Línea del ingreso promedio por persona en el mundo: 1.100 dólares en el año 1, 1.500 en 1820, 8.200 en 1970 y 21.900 en 2025',
-      alt_adocao: 'Barras con los años que tardó cada tecnología en llegar a casi la mitad: teléfono 40, electricidad 16, computadora 14, internet 8, celular 7, radio 5, redes sociales 4 y ChatGPT 3,2',
+      hoje0: 'precio inicial', em1: '1 año después', em2: '2 años después', c60: '63 centavos', r1000: 'R$ 1.000', r25: 'R$ 25',
+      vagas: '100 empleos, al ritmo de las otras profesiones', falta15: '15 menos en julio de 2025', falta19: '19 menos en junio de 2026',
+      s25: '1.er semestre de 2025', s26: '1.er semestre de 2026', p30: '2030, promedio por semestre', previsao: 'previsión', u47: '4.700*', u25: '25.000',
+      alt_renda: 'Línea del PIB por persona en el mundo, en dólares internacionales: 1.100 en el año 1, 1.500 en 1820, 8.200 en 1970 y 21.900 en 2025',
+      alt_adocao: 'Barras con los años para pasar del 10% a casi la mitad de los hogares: teléfono 40, electricidad 16, computadora 14, internet 8, celular 7, radio 5, redes sociales 4. Aparte, ChatGPT: 3,2 años, de cero a casi la mitad de los adultos',
       alt_tarefa: 'Curva de la duración de la tarea que la IA puede hacer por sí sola: 4 minutos en marzo de 2023, 1 hora en febrero de 2025, 12 horas en febrero de 2026 y más de 16 horas en abril de 2026',
-      alt_preco: 'Tres columnas: 1.000 reales hoy, 25 reales en un año y 63 centavos en dos años',
-      alt_jovens: 'Cien cuadrados que representan empleos para jóvenes; 15 se apagan en julio de 2025 y 19 en junio de 2026',
-      alt_humanoides: 'Tres columnas: 4.700 humanoides en el 1.er semestre de 2025, 25 mil en el 1.er semestre de 2026 y una previsión de 750 mil en 2030',
-      r_curso: 'Tu carrera: {anos} y {custo}.', r_curso0: 'Tu carrera: {anos}.', umAno: '1 año', nAnos: '{n} años',
-      r_frase: 'Para cuando te gradúes, la duración de la tarea que la IA puede hacer por sí sola se duplica {f} si la IA desacelera, {m} al ritmo promedio desde 2019 y {a} al ritmo medido en 2026.',
+      alt_preco: 'Tres columnas: precio inicial de 1.000 reales, 25 reales 1 año después y 63 centavos 2 años después',
+      alt_jovens: 'Cien cuadrados representan los empleos de jóvenes si siguieran el ritmo de las profesiones menos expuestas. Se apagan 15 en julio de 2025 y 19 en junio de 2026',
+      alt_humanoides: 'Tres columnas por semestre: 4.700 humanoides en el primero de 2025, según nuestro cálculo, 25.000 en el primero de 2026 y una proyección promedio de 375.000 en 2030',
+      r_curso: 'Tu curso: {anos} y {custo}.', r_curso0: 'Tu carrera: {anos}.', umAno: '1 año', nAnos: '{n} años',
+      r_frase: 'Para cuando te gradúes, la tarea de software que la IA resuelve en la mitad de los intentos duplica su tamaño {f} si la IA desacelera, {m} al ritmo promedio desde 2019 y {a} al ritmo de la prueba de 2026.',
       vezes: 'veces', vez: 'vez', erro: 'Ingresa una duración de medio año a 8 años y una cuota mensual de cero o más.'
   };
 
@@ -134,6 +134,7 @@ loc: 'es-AR',
       var k = Object.keys(DADOS.adocao.anos), s = '';
       k.forEach(function (n, i) {
         var v = DADOS.adocao.anos[n], y = 10 + i * 39, w = Math.max(6, v / 40 * 186), ult = n === 'chatgpt', a = Math.min(4, Math.floor(i / 2) + (ult ? 1 : 0));
+        if (ult) s += '<line class="g-eixo" stroke-dasharray="4 4" x1="0" x2="392" y1="' + (y - 8) + '" y2="' + (y - 8) + '"/>' + t(248, y + 19, L.doZero, { c: 'g-m', at: a });
         s += t(0, y + 20, L['a_' + n], { c: ult ? 'g-f' : 'g-t' }) + '<rect class="' + (ult ? 'g-b1' : 'g-b0') + '" x="126" y="' + y + '" width="' + w + '" height="24" rx="4" data-at="' + a + '"/>' +
           t(126 + w + 8, y + 19, v.toLocaleString(L.loc) + (i === 0 || ult ? ' ' + L.anos : ''), { c: ult ? 'g-n2' : 'g-t', at: a });
       });
@@ -173,13 +174,13 @@ loc: 'es-AR',
       return svg(L.alt_jovens, t(0, 24, L.vagas, { c: 'g-m' }) + s + t(0, 268, L.falta15, { at: 1 }) + t(0, 304, L.falta19, { c: 'g-n2', at: 2 }));
     },
     humanoides: function (L) {
-      var h = DADOS.humanoides, v = [sem1de2025(), h.sem1_2026, h.previsao_2030], r = [L.u47, L.u25, L.u750], e = [L.s25, L.s26, L.p30], s = '';
+      var h = DADOS.humanoides, v = [sem1de2025(), h.sem1_2026, h.previsao_2030 / 2], r = [L.u47, L.u25, L.u375], e = [L.s25, L.s26, L.p30], s = '';
       v.forEach(function (n, i) {
-        var a = Math.max(2, n / 750000 * 216), cx = 66 + i * 134, partes = e[i].split(/ (?=de 20|of 20|del? 20|ano|full|año)/);
+        var a = Math.max(2, n / 375000 * 200), cx = 66 + i * 134, partes = e[i].split(/ (?=de 20|of 20|del? 20|por|média|average|per|promedio)/);
         s += '<rect class="' + (i === 2 ? 'g-prev' : 'g-b1') + '" x="' + (cx - 42) + '" y="' + (BASE - a) + '" width="84" height="' + a + '" rx="' + Math.min(4, a / 2) + '" data-at="' + i + '"/>' +
           t(cx, BASE - a - 12, r[i], { a: 'middle', c: i === 2 ? 'g-n2' : 'g-f', at: i }) + partes.map(function (p, k) { return t(cx, 302 + k * 18, p, { a: 'middle', c: 'g-m' }); }).join('');
       });
-      return svg(L.alt_humanoides, '<line class="g-eixo" x1="16" x2="384" y1="' + BASE + '" y2="' + BASE + '"/>' + s + t(334, 172, L.previsao, { a: 'middle', c: 'g-m', at: 2 }));
+      return svg(L.alt_humanoides, '<line class="g-eixo" x1="16" x2="384" y1="' + BASE + '" y2="' + BASE + '"/>' + s + t(334, 172, L.previsao, { a: 'middle', c: 'g-m', at: 2 }) + t(16, 24, L.contaNossa, { c: 'g-m', at: 0 }));
     }
   };
 
