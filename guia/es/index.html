@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salto 2031 — ¿para qué estudiar 5 años lo que la IA ya sabe?</title>
+<meta name="description" content="Saber siempre fue tu ventaja. Con la IA, ese conocimiento está al alcance de todos. Mira en 6 gráficos cuánto ha avanzado la IA, haz el cálculo para tu carrera y arma tu plan.">
+<meta property="og:title" content="Saber era tu ventaja. La IA puso ese conocimiento al alcance de todos.">
+<meta property="og:description" content="El salto en 6 gráficos y el cálculo para tu carrera. Gratis en inema.club.">
+<meta property="og:image" content="https://inematds.github.io/salto-2031/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/salto-2031/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/salto-2031/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/salto-2031/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  /* mapa "O que gasta IA" (#custos, D40): no celular cada etapa vira um bloco, para a variável aparecer sem arrastar */
+  #custos .tres-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
+  #custos code{overflow-wrap:anywhere}#custos table{width:100%;border-collapse:collapse}
+  @media(max-width:820px){#custos .tres-c{grid-template-columns:1fr}}
+  @media(max-width:540px){#custos table{min-width:0;display:block}#custos tbody,#custos thead{display:block}#custos tr:first-child{display:none}
+    #custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos td{display:block;padding:1px 0;border:0}#custos td:first-child{font-family:Sora;font-weight:800}}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.gr{display:block;width:100%;height:auto;overflow:visible}
+.gr text{font-family:Sora,sans-serif;fill:var(--txt)}
+.g-t{font-size:15px;font-weight:600}.gr .g-m{font-size:14px;fill:var(--mut)}.g-f{font-size:17px;font-weight:800}.g-n{font-size:27px;font-weight:800}.g-n2{font-size:20px;font-weight:800}
+.g-eixo{stroke:var(--dash);stroke-width:1}
+.g-l0,.g-l1{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.g-l0{stroke:var(--mut)}.g-l1{stroke:var(--gf);stroke-width:5}.g-trac{stroke-dasharray:3 9}
+.gr{--gf:#FACC15}body.light .gr,body.light .barra{--gf:#ca8a04}.barra{--gf:#FACC15}
+.g-p,.g-b1{fill:var(--gf)}.g-b0{fill:var(--mut)}.g-oca{fill:var(--bg2);stroke:var(--gf);stroke-width:3}
+.g-faixa{fill:var(--card)}.g-v{fill:var(--gf)}.g-vaz{fill:var(--bg2);stroke:var(--dash);stroke-width:1.5}
+.g-prev{fill:none;stroke:var(--gf);stroke-width:3;stroke-dasharray:7 6}
+.scan .gr [data-at]{opacity:0;transition:opacity .6s}.scan .gr [data-at].on{opacity:1}
+.voz{margin:30px 0 0;padding:20px 24px;border-left:5px solid #FACC15;background:var(--card);border-radius:0 14px 14px 0}.voz p{font:800 clamp(1.2rem,2.6vw,1.6rem)/1.35 Sora,sans-serif;margin:0 0 10px}.voz cite{font-style:normal;color:var(--mut);font-size:.95rem}
+.conta{margin-top:48px;padding:26px;border:2px solid #FACC15;border-radius:14px;background:var(--card);scroll-margin-top:80px}.conta>h3{font:800 clamp(1.3rem,3vw,1.8rem)/1.2 Sora,sans-serif;margin-bottom:8px}
+#conta-form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}#conta-form label{display:grid;gap:8px;font-weight:600}
+#conta-form input{font:800 1.3rem Sora,sans-serif;padding:10px 14px;border-radius:10px;border:1px solid var(--dash);background:var(--bg);color:var(--txt);width:100%;min-width:0}
+.conta-saida{font:600 clamp(1.05rem,2.2vw,1.25rem)/1.5 Sora,sans-serif;margin:0 0 18px}.conta-saida.ruim{color:var(--bad)}
+.barras{display:grid;gap:14px;margin-bottom:16px}.barra{display:grid;grid-template-columns:260px 1fr 92px;gap:14px;align-items:center}.barra span{color:var(--mut);font-size:.95rem}.barra i{display:flex;flex-wrap:wrap;gap:4px}.barra u{width:18px;height:26px;border-radius:4px;background:var(--gf);text-decoration:none}.barra b{font:800 1.15rem Sora,sans-serif}
+.ver{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:18px}.ver summary{cursor:pointer;font-weight:600}.ver ul{padding-left:1.1rem;margin-top:10px;display:grid;gap:8px}
+.q-img{width:100%;height:auto;max-width:760px;aspect-ratio:3/2;object-fit:cover;border-radius:12px;margin:6px 0 16px}
+@media(max-width:640px){#conta-form{grid-template-columns:1fr}.barra{grid-template-columns:1fr auto;gap:6px 12px}.barra span{grid-column:1/-1}.conta{padding:18px}}
+@media(prefers-reduced-motion:reduce){.scan .gr [data-at]{transition:none}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">📈 Salto 2031</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones"><a href="#jeitos">6 gráficos</a><a href="#conta">Tu cálculo</a><a href="#importantes">Temas clave</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Salto 2031</span> <span class="esp">¿Para qué estudiar 5 años lo que la IA ya sabe?</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Saber te daba ventaja.</span> <span class="l">La IA lo dio a todos.</span> <span class="l">Mira qué gran salto.</span></span>
+</h1>
+<p class="lead">Pagas con años y dinero por conocimientos que la IA ya te da en segundos. La humanidad tardaba generaciones en adaptarse. Esta vez, el cambio ocurre en lo que dura una carrera universitaria. Mira los 6 gráficos, haz las cuentas de tu carrera y descubre dónde está tu oportunidad.</p>
+</div>
+<figure class="f2"><img alt="Banner de El Salto: saber te daba ventaja y la IA puso ese conocimiento al alcance de todos" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
+<a class="btn ghost" href="#jeitos">Ver los 6 gráficos</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis y sin programar. Puedes abrirlo en tu celular.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Cada cifra tiene un enlace e indica si es una medición o una proyección.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>En marzo de 2023, la IA podía completar una tarea de 4 minutos. En febrero de 2026, una de 12 horas.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Una línea de luz horizontal que se dispara hacia arriba frente a una persona y un robot humanoide" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">En una frase</p>
+<p class="frase"><strong>Salto 2031 muestra con gráficos por qué saber mucho ya no te distingue como antes y qué puedes hacer para destacar.</strong> Incluye tres cosas:</p>
+<ul class="tres-j">
+<li>6 gráficos: desde siglos en los que casi nada cambió hasta la IA y los robots humanoides;</li>
+<li>un cálculo: cuánto cambiará la IA antes de que termines tu curso;</li>
+<li>una instrucción lista para usar: tu IA distingue lo que ya puede hacer en tu profesión de lo que todavía depende de ti y arma un plan de 30 días.</li>
+</ul>
+<blockquote class="voz"><p>“El conocimiento era lo que nos distinguía de los demás. En 5 o 10 años, ya no será así.”</p><cite>Nei Maldaner, INEMA. Esta opinión dio origen a la guía.</cite></blockquote>
+</div></div></section>
+
+
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quién</p>
+<h2>Es para ti si…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Mujer que estudia en una biblioteca y tiene dudas" class="quem-img" height="507" loading="lazy" src="../assets/quem-estudante.jpg" width="760"/>
+<h3>Pagas o vas a pagar una carrera universitaria</h3>
+<p>Son años de pagos mensuales. Quieres saber qué te seguirá sirviendo cuando te gradúes.</p>
+<p class="usa">Empieza por calcular el costo de tu carrera</p></article>
+<article class="pub"><img alt="Profesional con experiencia, preocupado en su oficina" class="quem-img" height="507" loading="lazy" src="../assets/quem-profissional.jpg" width="760"/>
+<h3>Vives de lo que sabes</h3>
+<p>Contador, abogado, analista, profesor, programador. Tu cliente ya consulta a la IA antes de preguntarte.</p>
+<p class="usa">Empieza por los gráficos 3, 4 y 5</p></article>
+<article class="pub"><img alt="Trabajador de almacén con un robot al fondo" class="quem-img" height="507" loading="lazy" src="../assets/quem-rotina.jpg" width="760"/>
+<h3>Trabajas con las manos</h3>
+<p>La IA en la pantalla no puede hacer tu trabajo. Ya están entrenando a un robot con forma humana para hacerlo.</p>
+<p class="usa">Empieza por el gráfico 6 y la pregunta 2</p></article>
+</div>
+</div></section>
+
+
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Banner El salto en 6 gráficos, con estos temas: siglos sin cambios, generaciones para cambiar, una IA que duplica su alcance, conocimiento a bajo costo, quién lo siente primero y humanoides" height="788" loading="lazy" src="../assets/banner-grade-es.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Cómo funciona</p>
+<h2>Del susto al plan en 3 pasos</h2>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Mira el salto</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Revisa los 6 gráficos. Te toma unos 5 minutos.</p></div>
+<p class="porque"><span>Por qué</span> Todo el mundo oye que "todo cambia rápido". Poca gente ha visto cuánto sube la curva.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>Haz tus cuentas</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Indica cuántos años dura tu carrera y cuánto cuesta al mes.</p></div>
+<div class="quem"><span class="tag prog">El programa</span><p>Te muestra cuánto vas a invertir y cuántas veces se duplicará el alcance de la IA para entonces.</p></div>
+<p class="porque"><span>Por qué</span> El salto de la humanidad se siente lejano. El salto hasta que te gradúes tiene fecha.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>Dale la vuelta a la situación</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Copia la instrucción y cuenta a qué te dedicas o qué estudias.</p></div>
+<div class="quem"><span class="tag">La IA</span><p>Divide tus tareas en tres grupos y arma un plan de 30 días para resolver un problema real.</p></div>
+<p class="porque"><span>Por qué</span> La misma máquina que te quita lo que te distingue te da un equipo que antes solo tenían las grandes empresas.</p>
+</article>
+</div>
+</div></section>
+
+
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Los 6 gráficos</p>
+<h2>El salto: siglos de cambios lentos y, de pronto, todo se acelera</h2>
+<div class="jeitos-l">
+
+<article class="jeito-l">
+<div class="scan" data-cena="4" data-ms="1100"><div class="ctl"><span>Dos mil años en una línea</span><button data-btn="" type="button">Pausar</button></div><div data-g="renda"></div></div>
+<div class="jl-txt">
+<p class="num">Gráfico 1 · datos medidos y estimados</p>
+<h3>Durante 1.800 años, casi nada cambió</h3>
+<p class="bom">Tu tatarabuelo vivió casi igual que su propio tatarabuelo. Tú, en cambio, vives de otra manera.</p>
+<p>El ingreso promedio por persona en el mundo era de US$ 1.100 en el año 1 y de US$ 1.500 en 1820. De 1970 a 2025, saltó de US$ 8.200 a US$ 21.900 (<a href="https://ourworldindata.org/grapher/global-average-gdp-per-capita-over-the-long-run.png" target="_blank" rel="noopener">Our World in Data</a>, con cifras ajustadas por inflación. Los valores antiguos son estimaciones de historiadores).</p>
+<p>Las reglas sobre cómo estudiar, trabajar y jubilarse surgieron en ese mundo más lento. Mucha gente todavía planea su vida con esas reglas.</p>
+<p class="analogia"><b>Como en el día a día:</b> imagina una carretera recta durante 1.800 kilómetros que al final se levanta como una pared. Nacimos en la pared y creemos que la carretera siempre fue así.</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="5" data-ms="900"><div class="ctl"><span>Años para pasar del 10% a casi la mitad</span><button data-btn="" type="button">Pausar</button></div><div data-g="adocao"></div></div>
+<div class="jl-txt">
+<p class="num">Gráfico 2 · medido en EE. UU.</p>
+<h3>Adaptarse tomaba toda una vida</h3>
+<p class="bom">Con el teléfono, la gente tuvo 40 años para acostumbrarse. Con ChatGPT, tuvo 3.</p>
+<p>Las barras muestran cuántos años tardó una novedad en pasar de cerca del 10% a cerca del 44% de los hogares (<a href="https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states.png" target="_blank" rel="noopener">Our World in Data</a>). Para ChatGPT, la cuenta fue más exigente y empezó desde cero. En poco más de 3 años, el 44% de los adultos ya lo usaba (<a href="https://www.pewresearch.org/chart/the-share-of-americans-who-say-they-use-chatgpt-has-more-than-doubled-since-2023/" target="_blank" rel="noopener">Pew, febrero de 2026</a>).</p>
+<p>En el trabajo, el cambio fue aún más lento. En un siglo, los empleos agrícolas pasaron del 41% al 1,9% del total en EE. UU. (<a href="https://ers.usda.gov/sites/default/files/_laserfiche/publications/44197/13566_eib3_1_.pdf" target="_blank" rel="noopener">USDA</a>). Hubo tiempo para que el hijo del agricultor trabajara en una fábrica y el nieto se hiciera contador.</p>
+<p class="analogia"><b>Como en el día a día:</b> antes, quien cambiaba de profesión era tu hijo. Ahora te toca a ti, quizá más de una vez.</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="4" data-ms="1200"><div class="ctl"><span>Tamaño de la tarea que resuelve la IA</span><button data-btn="" type="button">Pausar</button></div><div data-g="tarefa"></div></div>
+<div class="jl-txt">
+<p class="num">Gráfico 3 · medido</p>
+<h3>De 4 minutos a 12 horas antes de graduarte</h3>
+<p class="bom">Quienes entraron a la universidad en 2023 y se gradúan ahora estudiaron durante todo el período del gráfico.</p>
+<p>El instituto METR mide el tamaño de las tareas de software que la IA resuelve por sí sola. Lo mide según el tiempo que tardaría un especialista. En marzo de 2023, eran 4 minutos. En febrero de 2026, 12 horas (<a href="https://metr.org/time-horizons/" target="_blank" rel="noopener">METR</a>). El último punto supera las 16 horas. A partir de ahí, la prueba pierde precisión.</p>
+<p>En noviembre de 2026, METR calculó que ese tamaño se duplica cada 3,6 meses (<a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">informe</a>).</p>
+<p class="analogia"><b>Como en el día a día:</b> imagina a un practicante que en 2023 respondía un correo y hoy se encarga de un día y medio de trabajo. Todavía se equivoca. La prueba mide qué tarea logra resolver la mitad de las veces.</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="3" data-ms="1300"><div class="ctl"><span>Si saber costara R$ 1.000</span><button data-btn="" type="button">Pausar</button></div><div data-g="preco"></div></div>
+<div class="jl-txt">
+<p class="num">Gráfico 4 · cálculo propio con la caída medida</p>
+<h3>El precio de saber se desplomó</h3>
+<p class="bom">Cada respuesta cuesta cada vez menos. Tu mensualidad sigue igual.</p>
+<p>El precio de usar una IA con la misma precisión que GPT-4 en preguntas de ciencia de nivel de doctorado se redujo por un factor de 40 cada año (<a href="https://epoch.ai/data-insights/llm-inference-price-trends" target="_blank" rel="noopener">Epoch AI, marzo de 2025</a>). El gráfico aplica esa caída a un precio inicial de R$ 1.000. La caída varía mucho según la tarea.</p>
+<p>Cuando algo se vuelve casi gratis, tener mucho de eso deja de darte ventaja.</p>
+<p class="analogia"><b>Como en el día a día:</b> conocer todas las rutas de la ciudad le daba ventaja a un taxista. Con el GPS, cualquiera llega.</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="3" data-ms="1400"><div class="ctl"><span>Jóvenes de 22 a 25 años, EE. UU.</span><button data-btn="" type="button">Pausar</button></div><div data-g="jovens"></div></div>
+<div class="jl-txt">
+<p class="num">Gráfico 5 · medido</p>
+<h3>Quienes solo saben la teoría lo sienten primero</h3>
+<p class="bom">Cada vez cuesta más conseguir el primer empleo si solo sabes la teoría.</p>
+<p>En EE. UU., el empleo juvenil en las profesiones más expuestas a la IA está un 19% por debajo de donde estaría si hubiera seguido la misma tendencia que en las menos expuestas. Un año antes, la diferencia era del 15% (<a href="https://digitaleconomy.stanford.edu/news/canariesaug26/" target="_blank" rel="noopener">Stanford, agosto de 2026</a>).</p>
+<p>El empleo cayó donde el trabajo se apoya en lo que aprendes en libros y clases. Para quienes tienen experiencia, subió en los trabajos que dependen de lo que solo se aprende con la práctica. Stanford señala que los datos aún no demuestran que la IA sea la causa y que no se observa una pérdida general de empleos.</p>
+<p class="analogia"><b>Como en el día a día:</b> la receta del pastel está en todas partes. A quien sabe reconocer con la mano cuándo la masa está lista, lo siguen llamando.</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="3" data-ms="1300"><div class="ctl"><span>Robots humanoides enviados en todo el mundo</span><button data-btn="" type="button">Pausar</button></div><div data-g="humanoides"></div></div>
+<div class="jl-txt">
+<p class="num">Gráfico 6 · medido, con proyección en línea discontinua</p>
+<h3>Después de la cabeza, el cuerpo</h3>
+<p class="bom">La IA ya llegó a la pantalla. Con los robots humanoides, gana manos y piernas.</p>
+<p>En el 1º semestre de 2026 se enviaron casi 25 mil robots humanoides, 5 veces más que un año antes. IDC prevé más de 750 mil solo en 2030 (<a href="https://technode.com/2026/09/29/china-accounts-for-77-9-of-global-humanoid-robot-shipments-in-h1-idc-says/" target="_blank" rel="noopener">TechNode, septiembre de 2026</a>). Ya hay un modelo desde US$ 4.900, sin contar el envío ni los impuestos (<a href="https://www.unitree.com/R1" target="_blank" rel="noopener">Unitree</a>).</p>
+<p>Una cosa es enviarlos y otra es ponerlos a trabajar. Muchos todavía necesitan que alguien los controle a distancia (<a href="https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent" target="_blank" rel="noopener">IFR</a>). Ahí todavía hay tiempo.</p>
+<p class="analogia"><b>Como en el día a día:</b> piensa en aquellos celulares del tamaño de un ladrillo. Eran caros, limitados y algo ridículos. Diez años después, ya nadie se reía.</p>
+</div>
+</article>
+</div>
+
+<div class="conta" id="conta">
+<h3>Ahora, tu salto: haz la cuenta para tu curso</h3>
+<p>Sirve para una carrera universitaria, un posgrado, una formación técnica o un curso largo. Todo lo que escribes se queda en tu dispositivo.</p>
+<form id="conta-form">
+<label>¿Cuántos años dura? <input inputmode="decimal" max="8" min="0.5" name="anos" step="0.5" type="number" value="4"/></label>
+<label>¿Cuánto cuesta al mes, en reales? <input inputmode="numeric" min="0" name="mensal" step="50" type="number" value="800"/></label>
+</form>
+<p aria-live="polite" class="conta-saida" id="conta-saida"></p>
+<div class="barras">
+<div class="barra" id="b-freia"><span>Si la IA pierde ritmo (se duplica cada 12 meses, según nuestra hipótesis)</span><i aria-hidden="true"></i><b></b></div>
+<div class="barra" id="b-media"><span>Al ritmo promedio desde 2019 (6,2 meses)</span><i aria-hidden="true"></i><b></b></div>
+<div class="barra" id="b-atual"><span>Al ritmo medido en 2026 (3,6 meses)</span><i aria-hidden="true"></i><b></b></div>
+</div>
+<p class="mut">Cada cuadrado indica que la tarea duplica su tamaño. Con cuatro cuadrados, la tarea es 16 veces mayor. Es un cálculo, no una proyección. Nadie puede garantizar el ritmo de los próximos años y la medición solo abarca tareas de software.</p>
+</div>
+
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th>La lectura de INEMA</th><th>Lo que la máquina ya puede hacer</th><th>Lo que todavía le cuesta</th><th>Tu oportunidad</th></tr></thead>
+<tbody>
+<tr><th>Trabajo intelectual</th><td>investigar, resumir, calcular, escribir el primer borrador</td><td>hacerse cargo del resultado, conocer al cliente, decidir sin un manual</td><td>hacer por tu cuenta lo que antes requería un equipo</td></tr>
+<tr><th>Rutina de oficina</th><td>teclear, revisar, llenar formularios, responder preguntas frecuentes</td><td>resolver casos fuera de lo común, hablar con alguien que está nervioso</td><td>configurar y supervisar la automatización</td></tr>
+<tr><th>Tareas físicas repetitivas</th><td>manipular cajas y piezas iguales en un lugar ordenado (en pruebas)</td><td>trabajar en un lugar desordenado, manipular objetos blandos, improvisar</td><td>aprender a manejar y corregir robots antes que los demás</td></tr>
+<tr><th>Oficios y cuidados</th><td>preparar presupuestos, organizar citas, aclarar dudas técnicas</td><td>la destreza manual, la presencia y la confianza</td><td>usar la IA para atender a más personas y darles un mejor servicio</td></tr>
+</tbody>
+</table>
+</div>
+<details class="ver"><summary>Los datos de cada gráfico en una tabla</summary>
+<ul>
+<li><b>1. Ingreso por persona:</b> año 1, US$ 1.100 · 1500, US$ 1.300 · 1820, US$ 1.500 · 1900, US$ 3.100 · 1970, US$ 8.200 · 2000, US$ 12.800 · 2025, US$ 21.900.</li>
+<li><b>2. Años para pasar del 10% a casi la mitad de los hogares:</b> teléfono 40 · electricidad 16 · computadora 14 · internet 8 · celular 7 · radio 5 · redes sociales 4 · ChatGPT 3,2, medido desde cero.</li>
+<li><b>3. Tarea que resuelve la IA:</b> marzo de 2023, 4 min · junio de 2024, 11 min · febrero de 2025, 1 h · agosto de 2025, 3 h 23 min · diciembre de 2025, 5 h 52 min · febrero de 2026, 12 h · abril de 2026, 17 h 25 min, ya fuera del rango confiable.</li>
+<li><b>4. Precio:</b> R$ 1.000 · R$ 25 · R$ 0,63, con una reducción por un factor de 40 cada año.</li>
+<li><b>5. Jóvenes en las profesiones expuestas:</b> 15% por debajo en julio de 2025 · 19% por debajo en junio de 2026.</li>
+<li><b>6. Robots humanoides:</b> cerca de 4.700 en el 1º semestre de 2025 (cálculo propio a partir del aumento del 432,1%) · casi 25.000 en el 1º semestre de 2026 · más de 750.000 previstos para 2030.</li>
+</ul>
+</details>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Preguntas importantes</p>
+<h2>Las tres preguntas que quedan después del susto</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>¿Entonces ya no vale la pena estudiar?</h3>
+<p class="sub">Sí, vale la pena. Lo que pierde valor es estudiar solo para memorizar. En Brasil, quienes tienen un título universitario todavía ganan, en promedio, 2,5 veces lo que ganan quienes solo terminaron la secundaria (<a href="https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/censo-da-educacao-superior/brasil-tem-recorde-de-estudantes-na-graduacao" target="_blank" rel="noopener">MEC e Inep, noviembre de 2026</a>). Esa cifra refleja lo que ganan quienes estudiaron en otra época. No garantiza lo que ganará quien se gradúe en 2031.</p>
+<img alt="Un diploma sobre la mesa, con una ola de luz que se eleva detrás" class="q-img" height="507" loading="lazy" src="../assets/q-estudar.jpg" width="760"/>
+<div class="duas">
+<div class="bloco">
+<h3>Estudiar como antes</h3>
+<ul class="lista">
+<li><div><strong>Aprender todo primero y practicar después.</strong><span>Para cuando empiezas a practicar, la herramienta ya cambió.</span></div></li>
+<li><div><strong>Pagar mucho por el contenido.</strong><span>Esa parte ahora cuesta casi nada.</span></div></li>
+<li><div><strong>Elegir una profesión porque tiene fama de ser segura.</strong><span>Esa fama viene de un mundo que está cambiando.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Estudiar para dar el salto</h3>
+<ul class="lista sim">
+<li><div><strong>Practicar desde el primer mes.</strong><span>La IA te enseña justo cuando surge el problema.</span></div></li>
+<li><div><strong>Pagar por lo que la IA no te da.</strong><span>Laboratorios, prácticas profesionales, mentores, contactos y el registro que exige la ley.</span></div></li>
+<li><div><strong>Practicar con cien casos en vez de diez.</strong><span>La IA crea los casos, hace de cliente y te dice en qué te equivocaste ese mismo día.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> nadie aprende a nadar leyendo sobre el agua. Ahora puedes llevar la lectura en el bolsillo y dedicarle más tiempo a la piscina.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>¿Quienes hacen trabajos rutinarios están a salvo de los robots?</h3>
+<p class="sub">Por ahora, su trabajo sigue siendo necesario. Necesitamos gente que limpie, cargue, arme, cocine y haga entregas. Ningún robot a la venta hace todo eso por su cuenta. Pero ese margen de tiempo es limitado. Bill Gates prevé que los robots competirán por algunas tareas de construcción y hotelería antes de que termine esta década (<a href="https://rcpmag.com/articles/2026/08/28/bill-gates-take-on-jobs-and-ai.aspx" target="_blank" rel="noopener">RCP, agosto de 2026</a>).</p>
+<img alt="Una trabajadora y un robot humanoide sostienen la misma caja en un almacén" class="q-img" height="507" loading="lazy" src="../assets/q-rotina.jpg" width="760"/>
+<div class="duas">
+<div class="bloco">
+<h3>Lo que llega primero</h3>
+<p>Tareas repetitivas en espacios ordenados y con objetos parecidos, como cajas en un almacén o piezas en una fábrica. Ahí se hacen las pruebas de hoy. Conoce cada robot en <a href="https://inematds.github.io/humanoides-sem-propaganda/guia/" target="_blank" rel="noopener">Humanoides sem Propaganda</a>.</p>
+</div>
+<div class="bloco">
+<h3>Cómo aprovechar ese tiempo</h3>
+<p>Quien conoce bien el oficio es la persona indicada para enseñarle a la máquina, supervisarla y repararla. Empieza con la IA en tu celular. Úsala para preparar un presupuesto, organizar tu agenda, entender un manual en otro idioma o revisar la foto de una falla.</p>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> cuando llegó el montacargas, quienes conocían el almacén y aprendieron a manejarlo se convirtieron en operadores.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>3</span>¿Dónde está la oportunidad?</h3>
+<p class="sub">En el mismo cambio que nos asustó. Si todo el mundo tiene acceso al conocimiento, destaca quien elige un problema real y lo resuelve. Y nunca ha costado tan poco intentarlo.</p>
+<img alt="Una mujer frente a un prototipo que construyó sola en el taller" class="q-img" height="507" loading="lazy" src="../assets/q-oportunidade.jpg" width="760"/>
+<div class="duas">
+<div class="bloco">
+<h3>Lo que ahora puede hacer una sola persona</h3>
+<ul class="lista sim">
+<li><div><strong>Crear un programa sin saber programar.</strong><span>Describes lo que necesitas, la IA escribe el código y lo pruebas con el cliente.</span></div></li>
+<li><div><strong>Tener ayuda especializada cuando la necesites.</strong><span>Un contrato, una declaración de impuestos, un proyecto o una traducción. La IA prepara la primera versión al momento y un profesional revisa lo importante.</span></div></li>
+<li><div><strong>Probar una idea por semana.</strong><span>Antes, cada prueba requería un equipo, meses de trabajo y dinero.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que ahora vale más</h3>
+<ul class="lista sim">
+<li><div><strong>Saber qué problema vale la pena resolver.</strong><span>Quien vive el problema de cerca ve lo que la máquina no ve.</span></div></li>
+<li><div><strong>Dar la cara por el resultado.</strong><span>Alguien tiene que responder por lo que hizo la IA.</span></div></li>
+<li><div><strong>Ganarte la confianza de la gente.</strong><span>Eso no se puede descargar de internet.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> cuando todo el mundo tuvo una cámara en el celular, tomar fotos se volvió algo común. Quienes tenían algo que mostrar pudieron enseñárselo al mundo entero.</p>
+</div>
+</div></section>
+
+
+
+<section id="custos"><div class="wrap">
+<p class="kicker">Qué consume tu cuota de IA</p>
+<h2>Cuándo se usa IA, cuándo basta el programa y si hay una API</h2>
+<p class="sub">Los gráficos y el cálculo no consumen nada. La IA solo interviene si pegas la instrucción en tu IA, con el plan que ya usas.</p>
+<div class="tres-c">
+<div class="bloco"><h3>🧠 IA por suscripción</h3><p class="mut">Tu IA lee la instrucción, hace preguntas y arma el plan. Eso consume parte de la cuota de tu plan, incluso si es gratuito.</p></div>
+<div class="bloco"><h3>⚙️ Programa en tu equipo</h3><p class="mut">Tu navegador genera los gráficos y hace el cálculo.</p></div>
+<div class="bloco"><h3>🔌 API de servicio</h3><p class="mut">Ninguna. No se envía nada de lo que escribes.</p></div>
+</div>
+<table class="tabela">
+<tr><th>Etapa</th><th>Quién la hace</th><th>Qué consume</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td>Generar los gráficos y hacer el cálculo</td><td>⚙️ El programa</td><td>nada</td><td>no usa ningún modelo</td></tr>
+<tr><td>Separar tus tareas y armar el plan</td><td>🧠 la IA que abras</td><td>parte de la cuota de tu plan</td><td>en tu IA, porque el kit no elige el modelo</td></tr>
+</table>
+<p class="sub">El kit no tiene ninguna variable para configurar el modelo ni ninguna clave de API.</p>
+</div></section>
+
+
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de empezar</p>
+<h2>Qué necesitas y qué no promete la guía</h2>
+<div class="duas">
+<div class="bloco">
+<h3>Necesitas</h3>
+<ul class="lista sim">
+<li><div><strong>Un celular o una computadora.</strong><span>Para ver los gráficos y hacer el cálculo.</span></div></li>
+<li><div><strong>Un chat con IA.</strong><span>ChatGPT, Claude o Gemini. Solo para enviar la instrucción. Puedes usar la versión gratuita.</span></div></li>
+<li><div><strong>Media hora para hacer un repaso honesto.</strong><span>Para anotar lo que realmente haces durante la semana.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>El kit no promete</h3>
+<ul class="lista">
+<li><div><strong>Adivinar qué pasará en 2031.</strong><span>Muestra lo que ya se midió y señala qué es una proyección.</span></div></li>
+<li><div><strong>Decirte si debes dejar tus estudios.</strong><span>La decisión es tuya. Las profesiones que exigen un registro siguen requiriendo un título.</span></div></li>
+<li><div><strong>Describir la situación de todo Brasil.</strong><span>Varias cifras son de Estados Unidos. En Brasil, los cambios pueden darse a otro ritmo.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">En la práctica</p>
+<h2>Descubre qué queda de ti cuando todo el mundo lo sabe todo</h2>
+<ol class="tres">
+<li><p>Abre una conversación nueva en la IA que ya usas.</p></li>
+<li><p>Pega la instrucción y responde sus preguntas una por una.</p></li>
+<li><p>Guarda la tabla de tus tareas y empieza la semana 1 del plan.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>El texto es para la IA. Solo tienes que copiarlo.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
+</div>
+<pre id="pedidoTxt">Quiero prepararme para el salto de la IA y los robots. Guíame con palabras sencillas, un paso a la vez. Espera mi respuesta antes de seguir.
+
+1. Pregúntame a qué me dedico o qué estudio, en qué ciudad, cuánto tiempo y dinero dedico al mes a estudiar y cuáles son las 10 tareas que más tiempo me ocupan cada semana.
+2. Pon cada tarea en uno de estos grupos y explica por qué en una línea:
+   A. La IA ya la hace: usa conocimientos que están en libros, manuales o internet.
+   B. Todavía depende de mí: requiere práctica, presencia, confianza, tomar decisiones o asumir responsabilidades.
+   C. Requiere trabajo manual: dime si se repite en un lugar organizado (el robot llega antes) o si hay que improvisar (el robot llega después).
+3. Muéstrame qué contenidos de mi curso o de mis estudios puedo conseguir casi gratis y por qué cosas vale la pena pagar: práctica, laboratorio, pasantías, contactos o un diploma que exige la ley.
+4. Sugiere 3 problemas reales de personas cercanas que podría resolver con la IA como parte de mi equipo. Pregúntame cuál elijo.
+5. Arma un plan de 30 días para resolver ese problema. Dime qué entregar cada semana para que una persona real lo use y cómo saber si funcionó.
+
+Reglas: no inventes cifras ni fechas. Aclara cuando algo sea una opinión o una predicción tuya. No me digas que deje mi curso o mi trabajo. Muéstrame los pros y los contras y deja que yo decida.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>¿Solo quieres entenderlo sin instalar nada?</h3><p class="mut">Mira los <a href="#jeitos">6 gráficos</a> y calcula <a href="#conta">cuánto te cuesta tu curso</a>.</p></div>
+<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">Todo se abre en el navegador, sin instalar nada. El repositorio está en <a href="https://github.com/inematds/salto-2031" target="_blank" rel="noopener">github.com/inematds/salto-2031</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los datos y los archivos están en el <a href="https://github.com/inematds/salto-2031/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/inematds/salto-2031/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">guía paso a paso</a>.</p></div>
+</div>
+</div></div></section>
+
+
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Videos</p>
+<h2>Mira el proyecto en video</h2>
+
+
+
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+
+
+<!-- VIDEOS:FIM -->
+</div></section>
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Cifras que no puedes pasar por alto</h2>
+<div class="numeros">
+<div class="numero"><b>4 min → 12 h</b><span>duración de una tarea de software que la IA logra resolver en la mitad de los intentos, de marzo de 2023 a febrero de 2026 (METR).</span></div>
+<div class="numero"><b>40 → 3 años</b><span>el teléfono pasó del 10% a casi la mitad de los hogares. ChatGPT pasó de cero a casi la mitad de los adultos. Ambas cifras son de EE. UU. (Our World in Data y Pew).</span></div>
+<div class="numero"><b>−19%</b><span>empleo juvenil en las profesiones más expuestas a la IA, en comparación con las menos expuestas, en EE. UU. (Stanford, agosto de 2026).</span></div>
+<div class="numero"><b>5×</b><span>más robots humanoides enviados en el 1.er semestre de 2026 que un año antes (IDC, citado por TechNode).</span></div>
+</div>
+<p class="sub fonte">Verificado el 22 de diciembre de 2026. El enlace de cada fuente está junto al gráfico.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Preguntas</p>
+<h2>Preguntas que todo el mundo hace</h2>
+<div class="faq">
+<details><summary>¿No es una exageración? Siempre dijeron que las máquinas iban a acabar con los empleos.</summary><p>Puede que tarde más. Hasta hoy, las mediciones no muestran una pérdida general de empleos. Esta vez, lo que cambia es que, en pocos años, las máquinas también harán tareas que requieren pensar. El plan de 30 días sirve en ambos casos: terminas con un problema resuelto.</p></details>
+<details><summary>¿Por qué 2031?</summary><p>Es dentro de 5 años. Es lo que dura una carrera universitaria que empieza en 2027. Para Nei, ese es el plazo más corto. La fecha no viene de un estudio.</p></details>
+<details><summary>Mi hijo va a presentar el examen de ingreso a la universidad. ¿Qué le digo?</summary><p>Hagan la cuenta juntos. Luego pregúntenle a la universidad cuántas horas de práctica hay, con quién va a trabajar y cómo se usa la IA en clase.</p></details>
+<details><summary>¿También en medicina, derecho e ingeniería?</summary><p>La ley sigue exigiendo un título para ejercer. Lo que cambia es el día a día: se dedica menos tiempo a consultar, calcular y redactar, y más a examinar, decidir y responder.</p></details>
+<details><summary>¿Tengo que pagar algo?</summary><p>No. La guía, la cuenta y la instrucción son gratis y están al alcance de todos.</p></details>
+</div>
+</div></div></section>
+
+
+
+<section class="fecho"><div class="wrap">
+<h2>Entonces, ¿para qué estudiar 5 años? Para saber hacer las cosas.</h2>
+<p>Y tú, ¿pagarías hoy una carrera universitaria de 5 años para tu hijo? Salto 2031 es gratis en inema.club, directamente en internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
+<p class="tresv"><a href="#jeitos">Los 6 gráficos</a> · <a href="https://github.com/inematds/salto-2031/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Construir desde cero (guía práctica)</a> · <a href="https://github.com/inematds/salto-2031" target="_blank" rel="noopener">El kit en GitHub</a></p>
+</div></section>
+<script src="../assets/salto.js"></script>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>Salto 2031 · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/salto-2031" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema oscuro", "copiado": "Copiado", "avisoCopiado": "Instrucción copiada.", "selecione": "Selecciona el texto y copia", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='salto-2031-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
