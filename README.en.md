@@ -14,7 +14,7 @@ Read the full guide with the charts and calculator at **https://inematds.github.
 
 ## Getting started
 
-Open the [prompt](kit/PEDIDO-PARA-SUA-IA.md) (in Portuguese), copy it, and paste it into a new chat in ChatGPT, Claude, or Gemini.
+Open the [prompt in the guide](https://inematds.github.io/salto-2031/guia/en/#comecar), copy it, and paste it into a new chat in ChatGPT, Claude, or Gemini.
 
 ---
 
@@ -34,7 +34,7 @@ bash ferramentas/graficos.sh        # generates the 6 PNG charts in kit/graficos
 |---|---|
 | `guia/assets/salto.js` | the numbers, the 6 charts, the calculator, and labels in 3 languages |
 | `kit/dados.json` | the same numbers, with a source for each one |
-| `kit/PEDIDO-PARA-SUA-IA.md` | the prompt for your AI |
+| `kit/PEDIDO-PARA-SUA-IA.md` | the prompt for your AI (in Portuguese) |
 | `kit/graficos/` | the charts as 1080×1080 PNGs, free to use with source credit |
 | `tests/salto.test.js` | tests for sourced data, calculations, invalid inputs, languages, and whether the prompt matches the one on the page |
 | `guia/` | the page (PT, `en/`, `es/`) |

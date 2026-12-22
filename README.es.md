@@ -14,7 +14,7 @@ Consulta la guía completa con los gráficos y el cálculo en **https://inematds
 
 ## Para empezar
 
-Abre la [instrucción](kit/PEDIDO-PARA-SUA-IA.md) (en portugués), cópiala y pégala en una conversación nueva de ChatGPT, Claude o Gemini.
+Abre la [instrucción en la guía](https://inematds.github.io/salto-2031/guia/es/#comecar), cópiala y pégala en una conversación nueva de ChatGPT, Claude o Gemini.
 
 ---
 
@@ -34,7 +34,7 @@ bash ferramentas/graficos.sh        # los 6 gráficos en PNG, en kit/graficos/
 |---|---|
 | `guia/assets/salto.js` | las cifras, los 6 gráficos, el cálculo de la carrera y las etiquetas en 3 idiomas |
 | `kit/dados.json` | las mismas cifras, con la fuente de cada una |
-| `kit/PEDIDO-PARA-SUA-IA.md` | la instrucción para tu IA |
+| `kit/PEDIDO-PARA-SUA-IA.md` | la instrucción para tu IA (en portugués) |
 | `kit/graficos/` | los gráficos en PNG 1080×1080, de uso libre si citas la fuente |
 | `tests/salto.test.js` | pruebas de los datos y sus fuentes, los cálculos, las entradas incorrectas, los idiomas y la coincidencia de la instrucción con la de la página |
 | `guia/` | la página (PT, `en/`, `es/`) |

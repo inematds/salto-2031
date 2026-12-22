@@ -68,7 +68,7 @@
       alt_jovens: 'Cem quadrados que representam os empregos de jovens se seguissem as profissões menos expostas; 15 se apagam em julho de 2025 e 19 em junho de 2026',
       alt_humanoides: 'Três colunas por semestre: 4.700 humanoides no 1º de 2025, por conta nossa, 25 mil no 1º de 2026 e previsão média de 375 mil em 2030',
       r_curso: 'Seu curso: {anos} e {custo}.', r_curso0: 'Seu curso: {anos}.', umAno: '1 ano', nAnos: '{n} anos',
-      r_frase: 'Até a sua formatura, a tarefa de software que a IA acerta em metade das tentativas dobra de tamanho {f} se ela frear, {m} na média desde 2019 e {a} no ritmo do teste de 2026.',
+      r_frase: 'Até a sua formatura, a tarefa de software que a IA acerta em metade das tentativas dobraria de tamanho {f} se ela frear, {m} na média desde 2019 e {a} no ritmo do teste de 2026.',
       vezes: 'vezes', vez: 'vez', erro: 'Escreva de meio ano a 8 anos, e uma mensalidade de zero para cima.'
     }
   };
@@ -76,10 +76,10 @@
 loc: 'en-US', contaNossa: '* our estimate, based on 432% growth', u375: '375,000', doZero: 'from zero, adults',
       ano1: 'year 1', hoje: '2025', renda1: '1,100', renda1970: '1970: 8,200', renda2025: '21,900', plano: '1,800 years of little change', eixoRenda: 'GDP per person, in international dollars',
       a_telefone: 'Telephone', a_eletricidade: 'Electricity', a_computador: 'Computer', a_internet: 'Internet', a_celular: 'Cell phone', a_radio: 'Radio', a_redes: 'Social media', a_chatgpt: 'ChatGPT', anos: 'years',
-      min4: '4 minutes', h1: '1 hour', h12: '12 hours', h17: 'over 16 hours', curso: '4 years of college', entrou: 'started', forma: 'graduates',
-      hoje0: 'starting price', em1: '1 year later', em2: '2 years later', c60: '63 cents', r1000: 'R$1,000', r25: 'R$25',
+      min4: '4 minutes', h1: '1 hour', h12: '12 hours', h17: 'over 16 hours', curso: '4 years of college', entrou: 'started college', forma: 'graduated',
+      hoje0: 'starting price', em1: '1 year later', em2: '2 years later', c60: 'R$0.63', r1000: 'R$1,000', r25: 'R$25',
       vagas: '100 jobs, at the pace of other occupations', falta15: '15 fewer in July 2025', falta19: '19 fewer in June 2026',
-      s25: 'First half of 2025', s26: 'First half of 2026', p30: '2030, average per half', previsao: 'forecast', u47: '4,700*', u25: '25,000',
+      s25: 'First half of 2025', s26: 'First half of 2026', p30: '2030, average per half-year', previsao: 'forecast', u47: '4,700*', u25: '25,000',
       alt_renda: 'Line chart of global GDP per person in international dollars: 1,100 in year 1, 1,500 in 1820, 8,200 in 1970, and 21,900 in 2025',
       alt_adocao: 'Bars show years to go from 10% to nearly half of households: telephone 40, electricity 16, computer 14, internet 8, cell phone 7, radio 5, social media 4. Separately, ChatGPT went from zero to nearly half of adults in 3.2 years',
       alt_tarefa: 'Curve showing the length of tasks AI can do on its own: 4 minutes in March 2023, 1 hour in February 2025, 12 hours in February 2026, and over 16 hours in April 2026',
@@ -87,7 +87,7 @@ loc: 'en-US', contaNossa: '* our estimate, based on 432% growth', u375: '375,000
       alt_jovens: '100 squares represent jobs for young workers if they followed the trend in less exposed occupations. 15 fade out in July 2025 and 19 in June 2026',
       alt_humanoides: 'Three columns with half-year figures: 4,700 humanoid robots in the first half of 2025 by our estimate, 25,000 in the first half of 2026, and a projected average of 375,000 per half in 2030',
       r_curso: 'Your program: {anos} and {custo}.', r_curso0: 'Your program: {anos}.', umAno: '1 year', nAnos: '{n} years',
-      r_frase: 'By the time you graduate, the size of the software task AI completes half the time doubles {f} if progress slows, {m} at the average pace since 2019, and {a} at the pace of the 2026 test.',
+      r_frase: 'By graduation, the length of software tasks AI can complete with a 50% success rate could double {f} if progress slows, {m} at the average pace since 2019, or {a} at the pace of the 2026 test.',
       vezes: 'times', vez: 'time', erro: 'Enter a duration from half a year to 8 years and a monthly tuition of zero or more.'
   };
   ROTULOS.es = {
@@ -105,7 +105,7 @@ loc: 'es-AR', contaNossa: '* cálculo propio, con un alza del 432%', u375: '375.
       alt_jovens: 'Cien cuadrados representan los empleos de jóvenes si siguieran el ritmo de las profesiones menos expuestas. Se apagan 15 en julio de 2025 y 19 en junio de 2026',
       alt_humanoides: 'Tres columnas por semestre: 4.700 humanoides en el primero de 2025, según nuestro cálculo, 25.000 en el primero de 2026 y una proyección promedio de 375.000 en 2030',
       r_curso: 'Tu carrera: {anos} y {custo}.', r_curso0: 'Tu carrera: {anos}.', umAno: '1 año', nAnos: '{n} años',
-      r_frase: 'Para cuando te gradúes, la tarea de software que la IA resuelve en la mitad de los intentos duplica su tamaño {f} si la IA desacelera, {m} al ritmo promedio desde 2019 y {a} al ritmo de la prueba de 2026.',
+      r_frase: 'Para cuando te gradúes, la tarea de software que la IA resuelve en la mitad de los intentos duplicaría su tamaño {f} si el avance de la IA se desacelera, {m} al ritmo promedio desde 2019 y {a} al ritmo de la prueba de 2026.',
       vezes: 'veces', vez: 'vez', erro: 'Ingresa una duración de medio año a 8 años y una cuota mensual de cero o más.'
   };
 

@@ -12,4 +12,4 @@ test('os idiomas têm os mesmos rótulos', () => { const k = Object.keys(S.ROTUL
 test('cada gráfico desenha nos idiomas, sem undefined nem NaN', () => Object.values(S.ROTULOS).forEach(L => Object.values(S.G).forEach(g => { const s = g(L); a.ok(s.startsWith('<svg')); a.doesNotMatch(s, /undefined|NaN/); })));
 test('a frase da conta diz os três ritmos', () => { const t = S.texto(S.ROTULOS.pt, S.conta(4, 800)); a.match(t, /4 anos/); a.match(t, /38\.400/); a.match(t, /4 vezes.*7 vezes.*13 vezes/); });
 test('o pedido do kit é o mesmo da página', () => { const p = r('guia/index.html').match(/<pre id="pedidoTxt">([\s\S]*?)<\/pre>/)[1]; a.ok(r('kit/PEDIDO-PARA-SUA-IA.md').includes(p)); });
-test('uma dobra só fica no singular', () => { a.match(S.texto(S.ROTULOS.pt, S.conta(1, 0)), /1 vez se ela/); a.match(S.texto(S.ROTULOS.en, S.conta(1, 0)), /1 time if/); a.match(S.texto(S.ROTULOS.es, S.conta(1, 0)), /1 vez si/); });
+test('uma dobra só fica no singular', () => { a.match(S.texto(S.ROTULOS.pt, S.conta(1, 0)), /1 vez se ela/); a.match(S.texto(S.ROTULOS.en, S.conta(1, 0)), /1 time if/); a.match(S.texto(S.ROTULOS.es, S.conta(1, 0)), /1 vez si el avance/); });
