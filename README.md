@@ -16,6 +16,24 @@ Guia completo, com os gráficos e a conta: **https://inematds.github.io/salto-20
 
 Abra o [pedido](kit/PEDIDO-PARA-SUA-IA.md), copie e cole numa conversa nova do ChatGPT, do Claude ou do Gemini.
 
+## O que vem no kit
+
+Este kit serve para você ver o tamanho do salto da IA, fazer a conta do seu curso e montar um plano de 30 dias com o que ainda depende de você. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Pedido para a sua IA (em 3 idiomas no guia)](guia/index.html)**: separa suas tarefas entre o que a IA já faz, o que depende de você e o que pede mãos, e monta um plano de 30 dias.
+- **[Conta do seu curso](guia/assets/salto.js)**: mostra quanto você vai pagar e quantas vezes o alcance da IA em tarefas de software dobraria até lá, em três ritmos.
+- **[Gráficos do passado até a IA](kit/graficos)**: mostram a renda mundial em 2 mil anos, a adoção de novidades nos EUA e o tamanho da tarefa de software que a IA resolve.
+- **[Gráficos do impacto](kit/graficos)**: mostram a queda do preço de usar IA, o emprego de jovens nos EUA e os robôs humanoides enviados, com a previsão tracejada.
+
+**O que vem junto**
+
+- **[Números com a fonte](kit/dados.json)**: reúne os dados dos 6 gráficos, com o que cada um mede e o link de onde saiu.
+- **[Playbook](PLAYBOOK.md)**: ensina a montar um guia como este, da pesquisa dos números à publicação, com um pedido pronto para pesquisar.
+- **[Gerador dos gráficos](ferramentas/graficos.sh)**: desenha de novo as 6 imagens quadradas, prontas para post. Pede Node (roda o programa) e o navegador Chromium.
+- **[Testes](tests/salto.test.js)**: conferem se a conta fecha, se cada gráfico tem link de fonte e se o pedido é igual ao da página. Pedem Node.
+
 ---
 
 ## Instalação técnica

@@ -16,6 +16,24 @@ Read the full guide with the charts and calculator at **https://inematds.github.
 
 Open the [prompt in the guide](https://inematds.github.io/salto-2031/guia/en/#comecar), copy it, and paste it into a new chat in ChatGPT, Claude, or Gemini.
 
+## What’s in the kit
+
+This kit helps you see the size of the AI leap, run the numbers for your course, and build a 30-day plan around what still depends on you. Here’s what you get:
+
+**The main pieces**
+
+- **[Prompt for your AI (in 3 languages in the guide)](guia/en/index.html)**: sorts your tasks into what AI can already do, what depends on you, and what takes hands-on work, and builds a 30-day plan.
+- **[Your course calculation](guia/assets/salto.js)**: shows how much you'll pay and how many times AI's reach in software tasks would double by graduation, at three different rates.
+- **[Charts from the past to AI](kit/graficos)**: show world income over 2,000 years, how fast new technologies were adopted in the U.S., and the size of the software task AI can solve.
+- **[Impact charts](kit/graficos)**: show the falling price of using AI, youth employment in the U.S., and humanoid robots shipped, with the forecast shown as a dashed line.
+
+**What comes with it**
+
+- **[Numbers with sources](kit/dados.json)**: gathers the data behind the 6 charts, with what each one measures and a link to where it came from.
+- **[Playbook](PLAYBOOK.en.md)**: teaches you how to build a guide like this one, from researching the numbers to publishing, with a ready-to-use prompt for research.
+- **[Chart generator](ferramentas/graficos.sh)**: redraws the 6 square images, ready to post. It requires Node (which runs the program) and the Chromium browser.
+- **[Tests](tests/salto.test.js)**: check that the math adds up, that each chart has a source link, and that the prompt matches the one on the page. They require Node.
+
 ---
 
 ## Technical setup

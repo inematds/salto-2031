@@ -16,6 +16,24 @@ Consulta la guía completa con los gráficos y el cálculo en **https://inematds
 
 Abre la [instrucción en la guía](https://inematds.github.io/salto-2031/guia/es/#comecar), cópiala y pégala en una conversación nueva de ChatGPT, Claude o Gemini.
 
+## Qué incluye el kit
+
+Este kit te ayuda a ver el tamaño del salto de la IA, hacer el cálculo de tu curso y armar un plan de 30 días con lo que todavía depende de ti. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Instrucción para tu IA (en 3 idiomas en la guía)](guia/es/index.html)**: divide tus tareas entre lo que la IA ya puede hacer, lo que depende de ti y lo que requiere manos, y arma un plan de 30 días.
+- **[Cálculo de tu curso](guia/assets/salto.js)**: muestra cuánto vas a pagar y cuántas veces se duplicaría el alcance de la IA en tareas de software hasta entonces, a tres ritmos.
+- **[Gráficos del pasado hasta la IA](kit/graficos)**: muestran el ingreso mundial en 2 mil años, la adopción de novedades en EE. UU. y el tamaño de la tarea de software que la IA resuelve.
+- **[Gráficos del impacto](kit/graficos)**: muestran la caída del precio de usar IA, el empleo de jóvenes en EE. UU. y los robots humanoides enviados, con la previsión en línea punteada.
+
+**Lo que viene incluido**
+
+- **[Cifras con su fuente](kit/dados.json)**: reúne los datos de los 6 gráficos, con lo que mide cada uno y el enlace de donde salió.
+- **[Playbook](PLAYBOOK.es.md)**: enseña a armar una guía como esta, desde la investigación de las cifras hasta la publicación, con una instrucción lista para investigar.
+- **[Generador de los gráficos](ferramentas/graficos.sh)**: vuelve a dibujar las 6 imágenes cuadradas, listas para publicar. Requiere Node (ejecuta el programa) y el navegador Chromium.
+- **[Pruebas](tests/salto.test.js)**: comprueban si el cálculo cuadra, si cada gráfico tiene enlace a la fuente y si la instrucción es igual a la de la página. Requieren Node.
+
 ---
 
 ## Instalación técnica
