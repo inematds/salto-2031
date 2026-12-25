@@ -16,6 +16,13 @@ Guia completo, com os gráficos e a conta: **https://inematds.github.io/salto-20
 
 Abra o [pedido](kit/PEDIDO-PARA-SUA-IA.md), copie e cole numa conversa nova do ChatGPT, do Claude ou do Gemini.
 
+## Quanto custa
+
+O guia, os gráficos, a conta e o pedido são gratuitos. Você só precisa de um celular ou computador e de uma IA de conversa, que pode ser a versão gratuita. O kit não cobra por uso. Se quiser um plano pago de IA, confira o preço no site oficial.
+
+- **🧠 IA:** A sua IA lê o pedido, faz perguntas, separa as suas tarefas e monta o plano de 30 dias. Isso gasta o limite do seu plano, mesmo o gratuito.
+- **⚙️ Programa, sem IA:** Os 6 gráficos e a conta do curso rodam no seu navegador, sem gastar IA. O que você digita na conta não é enviado.
+
 ## O que vem no kit
 
 Este kit serve para você ver o tamanho do salto da IA, fazer a conta do seu curso e montar um plano de 30 dias com o que ainda depende de você. Para isso, você recebe:

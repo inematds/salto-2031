@@ -16,6 +16,13 @@ Read the full guide with the charts and calculator at **https://inematds.github.
 
 Open the [prompt in the guide](https://inematds.github.io/salto-2031/guia/en/#comecar), copy it, and paste it into a new chat in ChatGPT, Claude, or Gemini.
 
+## How much it costs
+
+The guide, the charts, the calculation, and the prompt are free. All you need is a phone or computer and an AI chatbot, and the free version is fine. The kit doesn't charge for use. If you want a paid AI plan, check the price on the official website.
+
+- **🧠 AI:** Your AI reads the prompt, asks questions, sorts your tasks, and builds the 30-day plan. This uses up your plan's limit, even on the free version.
+- **⚙️ Software, no AI:** The 6 charts and the course calculation run in your browser, without using any AI. What you type into the calculation isn't sent anywhere.
+
 ## What’s in the kit
 
 This kit helps you see the size of the AI leap, run the numbers for your course, and build a 30-day plan around what still depends on you. Here’s what you get:

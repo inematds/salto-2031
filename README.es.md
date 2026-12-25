@@ -16,6 +16,13 @@ Consulta la guía completa con los gráficos y el cálculo en **https://inematds
 
 Abre la [instrucción en la guía](https://inematds.github.io/salto-2031/guia/es/#comecar), cópiala y pégala en una conversación nueva de ChatGPT, Claude o Gemini.
 
+## Cuánto cuesta
+
+La guía, los gráficos, el cálculo y la instrucción son gratuitos. Solo necesitas un celular o una computadora y un chat con IA, que puede ser la versión gratuita. El kit no cobra por uso. Si quieres un plan de pago de IA, revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Tu IA lee la instrucción, hace preguntas, separa tus tareas y arma el plan de 30 días. Esto consume el límite de tu plan, incluso el gratuito.
+- **⚙️ Programa, sin IA:** Los 6 gráficos y el cálculo del curso funcionan en tu navegador, sin gastar IA. Lo que escribes en el cálculo no se envía.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a ver el tamaño del salto de la IA, hacer el cálculo de tu curso y armar un plan de 30 días con lo que todavía depende de ti. Para eso, recibes lo siguiente:
